@@ -1,0 +1,11 @@
+family,condition,fold,config,output_dir
+transfer,s0_zeroshot_marseille_human_primary,0,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s0_zeroshot_marseille_human_primary,1,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s0_zeroshot_marseille_human_primary,2,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s0_zeroshot_marseille_human_primary,3,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s0_zeroshot_marseille_human_primary,4,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s1_zeroshot_marseille_human_primary,0,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s1_zeroshot_marseille_human_primary,1,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s1_zeroshot_marseille_human_primary,2,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s1_zeroshot_marseille_human_primary,3,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s1_zeroshot_marseille_human_primary,4,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer

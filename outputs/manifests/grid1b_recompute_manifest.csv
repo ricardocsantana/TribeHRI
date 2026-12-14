@@ -1,0 +1,6 @@
+family,condition,fold,config,output_dir
+transfer,ne_hh_loso_zeroshot_ne_robot,0,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_hh_loso_zeroshot_ne_robot,1,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_hh_loso_zeroshot_ne_robot,2,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_hh_loso_zeroshot_ne_robot,3,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_hh_loso_zeroshot_ne_robot,4,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer

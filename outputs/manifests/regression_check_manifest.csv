@@ -1,0 +1,2 @@
+family,condition,fold,train_dataset,config,output_dir
+linear_ridge,speaker_state,0,dialog2brain,/proj/multimodal-conversation/users/x_rcald/dialog2brain/tribev2/configs/paper.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/linear_ridge/regression_check

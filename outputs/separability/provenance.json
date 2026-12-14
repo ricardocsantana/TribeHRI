@@ -1,0 +1,21 @@
+{
+  "n_runs": 2904,
+  "modalities": [
+    "text_without_tags",
+    "audio_operator",
+    "audio_participant",
+    "video"
+  ],
+  "corpora": {
+    "Marseille": {
+      "human": "marseille_human",
+      "robot": "marseille_robot",
+      "paired": true
+    },
+    "NeuroEngage": {
+      "human": "neuroengage_human",
+      "robot": "neuroengage_robot",
+      "paired": false
+    }
+  }
+}

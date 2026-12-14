@@ -1,0 +1,9 @@
+corpus,modality,label,loso_nearest_centroid_accuracy,majority_baseline
+Marseille,text_without_tags,text,0.856418918918919,0.5016891891891891
+Marseille,audio_operator,partner's voice,0.9932432432432432,0.5016891891891891
+Marseille,audio_participant,own voice,0.5422297297297297,0.5016891891891891
+Marseille,video,partner's appearance,1.0,0.5016891891891891
+NeuroEngage,text_without_tags,text,0.9104477611940298,0.582089552238806
+NeuroEngage,audio_operator,partner's voice,0.9328358208955224,0.582089552238806
+NeuroEngage,audio_participant,own voice,0.582089552238806,0.582089552238806
+NeuroEngage,video,partner's appearance,1.0,0.582089552238806

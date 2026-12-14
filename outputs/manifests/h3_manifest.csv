@@ -1,0 +1,11 @@
+family,condition,fold,config,output_dir
+transfer,h3_cross_ne_to_mar,0,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_ne_to_mar,1,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_ne_to_mar,2,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_ne_to_mar,3,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_ne_to_mar,4,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_mar_to_ne,0,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_mar_to_ne,1,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_mar_to_ne,2,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_mar_to_ne,3,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,h3_cross_mar_to_ne,4,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer

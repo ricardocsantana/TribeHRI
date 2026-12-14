@@ -1,0 +1,6 @@
+family,condition,fold,train_dataset,config,output_dir,run_name
+tribe_finetune,full_train_dual_audio_linear_fusion,0,mar_ne_pooled_b2marhh,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,mar_ne_b2marhh
+tribe_finetune,full_train_dual_audio_linear_fusion,1,mar_ne_pooled_b2marhh,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,mar_ne_b2marhh
+tribe_finetune,full_train_dual_audio_linear_fusion,2,mar_ne_pooled_b2marhh,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,mar_ne_b2marhh
+tribe_finetune,full_train_dual_audio_linear_fusion,3,mar_ne_pooled_b2marhh,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,mar_ne_b2marhh
+tribe_finetune,full_train_dual_audio_linear_fusion,4,mar_ne_pooled_b2marhh,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,mar_ne_b2marhh

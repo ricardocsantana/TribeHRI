@@ -1,0 +1,103 @@
+component,contrast,network,dz,p,q_holm17,n_positive
+full,cost_test_human,Visual central,0.092467,4.99998e-06,8.49996e-05,25
+full,cost_test_human,Visual peripheral,0.086615,4.99998e-06,8.49996e-05,24
+full,cost_test_human,Somatomotor A,0.083245,4.99998e-06,8.49996e-05,22
+full,cost_test_human,Somatomotor B,0.091707,4.99998e-06,8.49996e-05,25
+full,cost_test_human,Dorsal attention A,0.076537,4.99998e-06,8.49996e-05,25
+full,cost_test_human,Dorsal attention B,0.073864,9.99995e-06,8.49996e-05,22
+full,cost_test_human,Salience/VenAttn A,0.086026,4.99998e-06,8.49996e-05,24
+full,cost_test_human,Salience/VenAttn B,0.079878,4.99998e-06,8.49996e-05,24
+full,cost_test_human,Limbic A,0.071077,4.99998e-06,8.49996e-05,25
+full,cost_test_human,Limbic B,0.067117,9.99995e-06,8.49996e-05,24
+full,cost_test_human,Control C,0.063687,9.99995e-06,8.49996e-05,22
+full,cost_test_human,Control A,0.056671,2.99999e-05,8.49996e-05,21
+full,cost_test_human,Control B,0.070856,4.99998e-06,8.49996e-05,22
+full,cost_test_human,Temporal parietal,0.069406,4.99998e-06,8.49996e-05,25
+full,cost_test_human,Default C,0.059221,9.99995e-06,8.49996e-05,22
+full,cost_test_human,Default A,0.064722,4.99998e-06,8.49996e-05,24
+full,cost_test_human,Default B,0.076850,4.99998e-06,8.49996e-05,24
+full,cost_test_robot,Visual central,0.023539,0.00540497,0.0638997,18
+full,cost_test_robot,Visual peripheral,0.027875,0.000904995,0.0135749,22
+full,cost_test_robot,Somatomotor A,0.014331,0.182789,0.351808,14
+full,cost_test_robot,Somatomotor B,0.032069,8.99996e-05,0.00152999,21
+full,cost_test_robot,Dorsal attention A,0.019572,0.0200599,0.120359,18
+full,cost_test_robot,Dorsal attention B,0.020885,0.0255749,0.127874,17
+full,cost_test_robot,Salience/VenAttn A,0.027257,0.00532497,0.0638997,18
+full,cost_test_robot,Salience/VenAttn B,0.026274,0.0117949,0.0943595,17
+full,cost_test_robot,Limbic A,0.010165,0.117269,0.351808,13
+full,cost_test_robot,Limbic B,0.008696,0.131479,0.351808,14
+full,cost_test_robot,Control C,0.023896,0.0441948,0.176779,17
+full,cost_test_robot,Control A,0.029007,0.00267999,0.0375198,19
+full,cost_test_robot,Control B,0.023084,0.00862496,0.0776246,16
+full,cost_test_robot,Temporal parietal,0.031490,0.000549997,0.00879996,19
+full,cost_test_robot,Default C,0.022191,0.00741996,0.0741996,18
+full,cost_test_robot,Default A,0.020287,0.0123899,0.0943595,16
+full,cost_test_robot,Default B,0.019894,0.00312498,0.0406248,19
+full,asymmetry,Visual central,0.068927,9.99995e-06,0.000149999,23
+full,asymmetry,Visual peripheral,0.058741,9.99995e-06,0.000149999,20
+full,asymmetry,Somatomotor A,0.068914,0.000499998,0.00249999,19
+full,asymmetry,Somatomotor B,0.059638,2.49999e-05,0.000274999,22
+full,asymmetry,Dorsal attention A,0.056966,8.49996e-05,0.000679997,20
+full,asymmetry,Dorsal attention B,0.052979,0.00264999,0.00794996,17
+full,asymmetry,Salience/VenAttn A,0.058769,0.000139999,0.000979995,19
+full,asymmetry,Salience/VenAttn B,0.053604,0.000334998,0.00200999,20
+full,asymmetry,Limbic A,0.060912,4.99998e-06,8.49996e-05,24
+full,asymmetry,Limbic B,0.058421,3.99998e-05,0.000399998,20
+full,asymmetry,Control C,0.039791,0.00401998,0.00803996,19
+full,asymmetry,Control A,0.027663,0.0180549,0.0180549,18
+full,asymmetry,Control B,0.047772,7.49996e-05,0.000674997,20
+full,asymmetry,Temporal parietal,0.037916,1.49999e-05,0.000179999,22
+full,asymmetry,Default C,0.037030,0.00103999,0.00415998,19
+full,asymmetry,Default A,0.044435,9.99995e-06,0.000149999,22
+full,asymmetry,Default B,0.056955,4.99998e-06,8.49996e-05,25
+input,cost_test_human,Visual central,0.038037,0.000249999,0.000999995,19
+input,cost_test_human,Visual peripheral,0.054950,5.99997e-05,0.000359998,20
+input,cost_test_human,Somatomotor A,0.072511,4.99998e-06,8.49996e-05,22
+input,cost_test_human,Somatomotor B,0.068424,4.99998e-06,8.49996e-05,25
+input,cost_test_human,Dorsal attention A,0.046320,1.49999e-05,0.000119999,20
+input,cost_test_human,Dorsal attention B,0.060786,3.99998e-05,0.000279999,20
+input,cost_test_human,Salience/VenAttn A,0.061434,4.99998e-06,8.49996e-05,23
+input,cost_test_human,Salience/VenAttn B,0.061633,4.99998e-06,8.49996e-05,23
+input,cost_test_human,Limbic A,0.047293,4.99998e-06,8.49996e-05,23
+input,cost_test_human,Limbic B,0.046844,9.99995e-06,8.99996e-05,23
+input,cost_test_human,Control C,0.037005,0.000934995,0.00186999,21
+input,cost_test_human,Control A,0.039646,0.000149999,0.000749996,20
+input,cost_test_human,Control B,0.054803,4.99998e-06,8.49996e-05,22
+input,cost_test_human,Temporal parietal,0.022187,0.0100599,0.0100599,16
+input,cost_test_human,Default C,0.035262,0.000399998,0.00119999,18
+input,cost_test_human,Default A,0.042063,4.99998e-06,8.49996e-05,22
+input,cost_test_human,Default B,0.050840,4.99998e-06,8.49996e-05,24
+input,cost_test_robot,Visual central,-0.005437,0.508472,1,10
+input,cost_test_robot,Visual peripheral,0.004074,0.619862,1,14
+input,cost_test_robot,Somatomotor A,-0.019539,0.0386698,0.541377,6
+input,cost_test_robot,Somatomotor B,0.008159,0.195199,1,15
+input,cost_test_robot,Dorsal attention A,-0.010144,0.126584,1,7
+input,cost_test_robot,Dorsal attention B,-0.011102,0.225414,1,10
+input,cost_test_robot,Salience/VenAttn A,-0.003764,0.630117,1,11
+input,cost_test_robot,Salience/VenAttn B,-0.005476,0.496398,1,9
+input,cost_test_robot,Limbic A,-0.023404,4.99998e-06,8.49996e-05,3
+input,cost_test_robot,Limbic B,-0.025813,0.000959995,0.0153599,6
+input,cost_test_robot,Control C,-0.004846,0.599327,1,6
+input,cost_test_robot,Control A,-0.001455,0.832236,1,11
+input,cost_test_robot,Control B,-0.009742,0.201549,1,9
+input,cost_test_robot,Temporal parietal,-0.001066,0.878781,1,11
+input,cost_test_robot,Default C,-0.004001,0.509572,1,12
+input,cost_test_robot,Default A,-0.012551,0.0889296,1,8
+input,cost_test_robot,Default B,-0.020346,0.00126499,0.0189749,3
+input,asymmetry,Visual central,0.043474,0.00694497,0.0188749,19
+input,asymmetry,Visual peripheral,0.050876,0.00377498,0.0188749,18
+input,asymmetry,Somatomotor A,0.092050,2.49999e-05,0.000324998,22
+input,asymmetry,Somatomotor B,0.060266,1.49999e-05,0.000224999,23
+input,asymmetry,Dorsal attention A,0.056464,0.000219999,0.00175999,21
+input,asymmetry,Dorsal attention B,0.071887,0.000279999,0.00195999,20
+input,asymmetry,Salience/VenAttn A,0.065198,9.49995e-05,0.000854996,22
+input,asymmetry,Salience/VenAttn B,0.067109,5.49997e-05,0.000549997,21
+input,asymmetry,Limbic A,0.070697,4.99998e-06,8.49996e-05,24
+input,asymmetry,Limbic B,0.072657,4.99998e-06,8.49996e-05,23
+input,asymmetry,Control C,0.041851,0.00548997,0.0188749,18
+input,asymmetry,Control A,0.041101,0.00468998,0.0188749,19
+input,asymmetry,Control B,0.064545,3.99998e-05,0.000479998,21
+input,asymmetry,Temporal parietal,0.023253,0.0414348,0.0414348,19
+input,asymmetry,Default C,0.039263,0.00274499,0.0164699,17
+input,asymmetry,Default A,0.054614,4.49998e-05,0.000494998,22
+input,asymmetry,Default B,0.071186,1.49999e-05,0.000224999,24

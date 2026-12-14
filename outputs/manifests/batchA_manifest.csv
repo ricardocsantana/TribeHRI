@@ -1,0 +1,16 @@
+family,condition,fold,config,output_dir
+transfer,s2mar_rev_zeroshot_mar_hh,0,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s2mar_rev_zeroshot_mar_hh,1,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s2mar_rev_zeroshot_mar_hh,2,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s2mar_rev_zeroshot_mar_hh,3,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,s2mar_rev_zeroshot_mar_hh,4,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2h_avgsubj,0,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2h_avgsubj,1,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2h_avgsubj,2,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2h_avgsubj,3,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2h_avgsubj,4,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2r_avgsubj,0,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2r_avgsubj,1,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2r_avgsubj,2,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2r_avgsubj,3,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer
+transfer,ne_pooled_b2r_avgsubj,4,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer

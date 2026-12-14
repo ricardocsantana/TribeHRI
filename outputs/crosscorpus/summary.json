@@ -1,0 +1,314 @@
+{
+  "design": [
+    {
+      "cell": "MAR-HH",
+      "subjects": 25,
+      "segments": 297,
+      "segments_per_subject": 11.88,
+      "tr_per_segment": 60.0,
+      "tr_min": 60.0,
+      "tr_max": 60.0,
+      "tr_per_subject": 712.8,
+      "scanner_runs": 99,
+      "segments_per_scanner_run": 3.0,
+      "total_tr": 17820
+    },
+    {
+      "cell": "MAR-HR",
+      "subjects": 25,
+      "segments": 295,
+      "segments_per_subject": 11.8,
+      "tr_per_segment": 60.0,
+      "tr_min": 60.0,
+      "tr_max": 60.0,
+      "tr_per_subject": 708.0,
+      "scanner_runs": 99,
+      "segments_per_scanner_run": 2.9797979797979797,
+      "total_tr": 17700
+    },
+    {
+      "cell": "NE-HH",
+      "subjects": 26,
+      "segments": 78,
+      "segments_per_subject": 3.0,
+      "tr_per_segment": 600.0,
+      "tr_min": 600.0,
+      "tr_max": 600.0,
+      "tr_per_subject": 1800.0,
+      "scanner_runs": 78,
+      "segments_per_scanner_run": 1.0,
+      "total_tr": 46800
+    },
+    {
+      "cell": "NE-HR",
+      "subjects": 19,
+      "segments": 56,
+      "segments_per_subject": 2.9473684210526314,
+      "tr_per_segment": 600.0,
+      "tr_min": 600.0,
+      "tr_max": 600.0,
+      "tr_per_subject": 1768.421052631579,
+      "scanner_runs": 56,
+      "segments_per_scanner_run": 1.0,
+      "total_tr": 33600
+    }
+  ],
+  "signal": [
+    {
+      "cell": "MAR-HH",
+      "n_segments": 297,
+      "ar1": 0.6389120817184448,
+      "var_lt_0p03Hz": 0.1860164999961853,
+      "var_0p03_0p1Hz": 0.36149653792381287,
+      "var_gt_0p1Hz": 0.45248696208000183,
+      "linear_trend_var": 0.11005300707754916,
+      "n_eff": 25.23554801940918
+    },
+    {
+      "cell": "MAR-HR",
+      "n_segments": 295,
+      "ar1": 0.6139551997184753,
+      "var_lt_0p03Hz": 0.16699907183647156,
+      "var_0p03_0p1Hz": 0.3477948307991028,
+      "var_gt_0p1Hz": 0.48520615696907043,
+      "linear_trend_var": 0.10548293524954695,
+      "n_eff": 27.162050247192383
+    },
+    {
+      "cell": "NE-HH",
+      "n_segments": 78,
+      "ar1": 0.598700761795044,
+      "var_lt_0p03Hz": 0.30887338519096375,
+      "var_0p03_0p1Hz": 0.2513367235660553,
+      "var_gt_0p1Hz": 0.43978989124298096,
+      "linear_trend_var": 0.00025667082347699224,
+      "n_eff": 283.4212341308594
+    },
+    {
+      "cell": "NE-HR",
+      "n_segments": 56,
+      "ar1": 0.5907405614852905,
+      "var_lt_0p03Hz": 0.29437366127967834,
+      "var_0p03_0p1Hz": 0.2586209177970886,
+      "var_gt_0p1Hz": 0.4470054507255554,
+      "linear_trend_var": 0.00024591147102558325,
+      "n_eff": 289.588134765625
+    }
+  ],
+  "stereotypy": {
+    "MAR-HH": 0.11384235452860594,
+    "MAR-HR": 0.12435802683234215,
+    "NE-HH": 0.013302543692519136,
+    "NE-HR": 0.016926481008627696
+  },
+  "across_subject": {
+    "MAR-HH": 0.2759477074444294,
+    "MAR-HR": 0.23787379138171671,
+    "NE-HH": 0.03358707070135726,
+    "NE-HR": 0.026269388556676477
+  },
+  "decomp": {
+    "matched|mean": 0.21812126843567922,
+    "matched|sem": 0.013357901863800785,
+    "mismatched|mean": 0.07354645571682267,
+    "mismatched|sem": 0.007947813595618013,
+    "destereotyped|mean": 0.15541379538293068,
+    "destereotyped|sem": 0.012542319290211257,
+    "detrended|mean": 0.21477810321933746,
+    "detrended|sem": 0.013250568595309927,
+    "windowed_60tr|mean": 0.2084205540928703,
+    "windowed_60tr|sem": 0.012603274285812508,
+    "pooled_zscored|mean": 0.2176670658433063,
+    "pooled_zscored|sem": 0.013336411237407047
+  },
+  "brain": {
+    "MAR-HH": 0.28422099351882935,
+    "MAR-HR": 0.2655692994594574,
+    "NE-HH": 0.18632416427135468,
+    "NE-HR": 0.18147924542427063
+  },
+  "modality": [
+    {
+      "cell": "MAR-HH",
+      "modality": "text_without_tags",
+      "shapley": 0.009373425506055355,
+      "share": 0.07177744060754776,
+      "singleton": 0.16321133077144623,
+      "full_model": 0.27718132734298706
+    },
+    {
+      "cell": "MAR-HH",
+      "modality": "audio_operator",
+      "shapley": 0.03971652314066887,
+      "share": 0.294768750667572,
+      "singleton": 0.24342721700668335,
+      "full_model": 0.27718132734298706
+    },
+    {
+      "cell": "MAR-HH",
+      "modality": "audio_participant",
+      "shapley": 0.05445673316717148,
+      "share": 0.4038103520870209,
+      "singleton": 0.25618329644203186,
+      "full_model": 0.27718132734298706
+    },
+    {
+      "cell": "MAR-HH",
+      "modality": "video",
+      "shapley": 0.030939174816012383,
+      "share": 0.22964347898960114,
+      "singleton": 0.22229380905628204,
+      "full_model": 0.27718132734298706
+    },
+    {
+      "cell": "MAR-HR",
+      "modality": "text_without_tags",
+      "shapley": 0.012396303005516529,
+      "share": 0.1095755398273468,
+      "singleton": 0.15796534717082977,
+      "full_model": 0.24413622915744781
+    },
+    {
+      "cell": "MAR-HR",
+      "modality": "audio_operator",
+      "shapley": 0.03156263753771782,
+      "share": 0.27319425344467163,
+      "singleton": 0.2031669169664383,
+      "full_model": 0.24413622915744781
+    },
+    {
+      "cell": "MAR-HR",
+      "modality": "audio_participant",
+      "shapley": 0.047663189470767975,
+      "share": 0.4126528203487396,
+      "singleton": 0.21601836383342743,
+      "full_model": 0.24413622915744781
+    },
+    {
+      "cell": "MAR-HR",
+      "modality": "video",
+      "shapley": 0.023576149716973305,
+      "share": 0.20457743108272552,
+      "singleton": 0.17544789612293243,
+      "full_model": 0.24413622915744781
+    },
+    {
+      "cell": "NE-HH",
+      "modality": "text_without_tags",
+      "shapley": 0.021947501227259636,
+      "share": 0.10805367678403854,
+      "singleton": 0.05785173550248146,
+      "full_model": 0.2039807140827179
+    },
+    {
+      "cell": "NE-HH",
+      "modality": "audio_operator",
+      "shapley": 0.06483006477355957,
+      "share": 0.3183320462703705,
+      "singleton": 0.18006257712841034,
+      "full_model": 0.2039807140827179
+    },
+    {
+      "cell": "NE-HH",
+      "modality": "audio_participant",
+      "shapley": 0.06987574696540833,
+      "share": 0.3431071639060974,
+      "singleton": 0.18011826276779175,
+      "full_model": 0.2039807140827179
+    },
+    {
+      "cell": "NE-HH",
+      "modality": "video",
+      "shapley": 0.04694169759750366,
+      "share": 0.23050710558891296,
+      "singleton": 0.14420942962169647,
+      "full_model": 0.2039807140827179
+    },
+    {
+      "cell": "NE-HR",
+      "modality": "text_without_tags",
+      "shapley": 0.02346162125468254,
+      "share": 0.12133871763944626,
+      "singleton": 0.07616861164569855,
+      "full_model": 0.19601958990097046
+    },
+    {
+      "cell": "NE-HR",
+      "modality": "audio_operator",
+      "shapley": 0.05790043994784355,
+      "share": 0.2992764711380005,
+      "singleton": 0.16454492509365082,
+      "full_model": 0.19601958990097046
+    },
+    {
+      "cell": "NE-HR",
+      "modality": "audio_participant",
+      "shapley": 0.07206934690475464,
+      "share": 0.3725084662437439,
+      "singleton": 0.18214087188243866,
+      "full_model": 0.19601958990097046
+    },
+    {
+      "cell": "NE-HR",
+      "modality": "video",
+      "shapley": 0.04002062603831291,
+      "share": 0.2068762332201004,
+      "singleton": 0.13146235048770905,
+      "full_model": 0.19601958990097046
+    }
+  ],
+  "floor": [
+    {
+      "cell": "MAR-HH",
+      "n": 25,
+      "empty": 0.13121235370635986,
+      "empty_sem": 0.013062974810600281,
+      "full": 0.2601794898509979,
+      "full_sem": 0.013359266519546508,
+      "frac_from_floor": 0.5043147206306458,
+      "modality_driven_z": 0.14005203545093536
+    },
+    {
+      "cell": "MAR-HR",
+      "n": 25,
+      "empty": 0.13665717840194702,
+      "empty_sem": 0.015021702647209168,
+      "full": 0.24653655290603638,
+      "full_sem": 0.01541697084903717,
+      "frac_from_floor": 0.5543079972267151,
+      "modality_driven_z": 0.11865834891796112
+    },
+    {
+      "cell": "NE-HH",
+      "n": 26,
+      "empty": 0.001590402564033866,
+      "empty_sem": 0.003350626075230777,
+      "full": 0.18244501948356628,
+      "full_sem": 0.012193478710267974,
+      "frac_from_floor": 0.008717160671949387,
+      "modality_driven_z": 0.18855801224708557
+    },
+    {
+      "cell": "NE-HR",
+      "n": 19,
+      "empty": 0.0044043711386621,
+      "empty_sem": 0.00418662769475277,
+      "full": 0.17846451699733734,
+      "full_sem": 0.012926102395740295,
+      "frac_from_floor": 0.02467925474047661,
+      "modality_driven_z": 0.18052470684051514
+    }
+  ],
+  "clock": {
+    "MAR-HH|window_100": 0.12849818982183933,
+    "MAR-HH|window_100_LOSO": 0.1085938386246562,
+    "MAR-HR|window_100": 0.14294418036937714,
+    "MAR-HR|window_100_LOSO": 0.09885354120284319,
+    "NE-HH|full_run": 0.017785918343668945,
+    "NE-HH|window_100": 0.009367018000025732,
+    "NE-HH|window_100_LOSO": 0.009769386505887758,
+    "NE-HR|full_run": 0.02959770568965101,
+    "NE-HR|window_100": 0.0054302185185645755,
+    "NE-HR|window_100_LOSO": 0.0008129407299412904
+  }
+}

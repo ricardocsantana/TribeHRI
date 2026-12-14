@@ -1,0 +1,2 @@
+family,condition,fold,train_dataset,config,output_dir,run_name
+tribe_finetune,full_train_dual_audio_linear_fusion,0,marseille_paired_h2h,/nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/configs/tribehri.yaml,/nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune,paired_h2h_marseille

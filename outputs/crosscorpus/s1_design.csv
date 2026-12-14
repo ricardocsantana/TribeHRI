@@ -1,0 +1,5 @@
+cell,subjects,segments,segments_per_subject,tr_per_segment,tr_min,tr_max,tr_per_subject,scanner_runs,segments_per_scanner_run,total_tr
+MAR-HH,25,297,11.88,60.0,60,60,712.8,99,3.0,17820
+MAR-HR,25,295,11.8,60.0,60,60,708.0,99,2.9797979797979797,17700
+NE-HH,26,78,3.0,600.0,600,600,1800.0,78,1.0,46800
+NE-HR,19,56,2.9473684210526314,600.0,600,600,1768.421052631579,56,1.0,33600

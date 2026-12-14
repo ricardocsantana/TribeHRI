@@ -1,0 +1,1213 @@
+# TribeHRI standalone config. NOT an extension of dialog2brain/tribev2/configs/paper.yaml --
+# load_config() (dialog2brain/config.py) does a plain yaml.safe_load with dotted --set
+# overrides and no include/extends/merge mechanism, so a new config must be a fully
+# standalone file.
+#
+# All `paths:` entries below are ABSOLUTE, unlike paper.yaml's repo-relative ones. This is
+# deliberate: dialog2brain/data.py's resolve_path() resolves a relative path against
+# `config["_config_path"]`'s grandparent directory, which is dialog2brain/tribev2/ for
+# paper.yaml but would be TribeHRI/ for this file -- reusing paper.yaml's relative paths
+# verbatim here would resolve to the wrong location. Absolute paths sidestep that entirely
+# (resolve_path returns an absolute Path unchanged).
+#
+# tribe.best_architecture below is CORRECTED relative to paper.yaml's (see EXPERIMENT_DESIGN.md
+# Sec 1): full_train_dual_audio_linear_fusion, not the speaker-state-supervised `dialog2brain`
+# condition paper.yaml's best_architecture currently (mis)points at. This only affects this
+# file -- paper.yaml is untouched.
+
+paths:
+  dialog2brain_embeddings: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/brainai/extracted_embeddings
+  marseille_embeddings: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/Marseille_data/extracted_embeddings
+  marseille_human_embeddings: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/datasets_clean/marseille_human
+  # Checkpoints from the MAR-HH'-trained source (manifest_conditions row
+  # s1src_marseille_human_primary below). Written as <output_dir>/<run_name>/fold-N/best.ckpt,
+  # so this points at the run_name folder directly -- deliberately NOT the
+  # dialog2brain_best_checkpoint_dir layout, which interposes <architecture_name> and needed a
+  # symlink workaround.
+  mar_hh_primary_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/s1src_marseille_human_primary
+  marseille_paired_embeddings: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/datasets_clean/marseille_paired
+  # S2 NE-HR checkpoints, for the train-HR -> test-HH cell of the NE 2x2. Must be S2 (HR-only),
+  # NOT s3_progressive_neuroengage_robot: S3 was pretrained on NE-HH, so scoring it on NE-HH
+  # would be testing on its own training data.
+  s2_neuroengage_robot_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/s2_hronly_neuroengage_robot
+  neuroengage_pooled_embeddings: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/datasets_clean/neuroengage_pooled
+  # Cross-corpus union tree for Grid 2's MAR+NE pooled row (built by
+  # TribeHRI/code/build_mar_ne_pooled_tree.py). Subjects are corpus-prefixed -- mar-sub-01,
+  # ne-sub-02 -- because Marseille (sub-01..25) and NE-HH (sub-01..33) share 20 raw ids and an
+  # unprefixed union would merge two different people into one readout row.
+  mar_ne_pooled_embeddings: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/datasets_clean/mar_ne_pooled
+  # Grid 2 cross-corpus off-diagonals (2026-09-09): each corpus's within-subject LORO pooled
+  # model, used as a zero-shot source against the other corpus. b2h/b2r share train+validation
+  # fold-for-fold within a row, so one checkpoint dir per corpus is the whole pooled model.
+  mar_pooled_loro_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/paired_b2h_marseille
+  ne_pooled_loro_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/ne_loro_b2h
+  # For the untrained-readout diagnostic: rescore these LOSO tribe_finetune runs through their
+  # OWN trained generic row instead of the held-out subject's never-trained row.
+  ne_hh_loso_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/ne_hh_loso
+  s2_marseille_robot_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/s2_hronly_marseille_robot
+  ne_pooled_b2h_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/ne_pooled_b2h
+  ne_pooled_b2r_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/ne_pooled_b2r
+  mar_pooled_b2h_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/mar_pooled_b2h
+  mar_pooled_b2r_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/mar_pooled_b2r
+  # LOSO analogue of the MAR+NE pooled row (2026-09-15), the third row of the LOSO big table.
+  mar_ne_loso_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/mar_ne_loso
+  mar_loso_x2h_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/mar_loso_x2h
+  mar_loso_x2r_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/mar_loso_x2r
+  marseille_robot_embeddings: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/datasets_clean/marseille_robot
+  neuroengage_robot_embeddings: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/datasets_clean/neuroengage_robot
+  pretrained_tribe_checkpoint: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/dialog2brain-release/checkpoints/tribe_pretrained.ckpt
+  yeo17_network_ids: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/brainai/paper_pipeline/outputs/11_build_yeo17_mapping/yeo17_fsaverage5.npy
+  # Dedicated, TribeHRI-owned checkpoint dir for the retrained base architecture (S1's source).
+  # Kept distinct from dialog2brain/tribev2/outputs/tribe_finetune/ so nothing there is at risk
+  # of being swept by whatever manual cleanup step deleted every prior condition's checkpoints
+  # (there is no automated cleanup
+  # script anywhere in the repo; checkpoints were deleted by hand, so retention here is simply
+  # "never run such a step against this directory", not a code flag).
+  dialog2brain_best_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribehri_base_retrain
+  # Unused by any condition below (kept only so the config is structurally complete/valid if
+  # something ever reads this key); points at the original, unmodified tribev2 output.
+  marseille_tribe_finetuned_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/dialog2brain/tribev2/outputs/transfer/tribe_weights_train_marseille
+  # H3 cross-corpus check (EXPERIMENT_DESIGN.md Sec 4): the two S3 checkpoint dirs, already
+  # produced by the S0-S3 matrix, reused zero-shot cross-corpus below. condition==run_name for
+  # these rows (no run_name override), so the checkpoint layout is output_dir/<condition>/fold-N/
+  # best.ckpt directly, unlike dialog2brain_best_checkpoint_dir's run_name/architecture-name split.
+  s3_neuroengage_robot_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/transfer/s3_progressive_neuroengage_robot
+  s3_marseille_robot_checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/transfer/s3_progressive_marseille_robot
+
+wandb:
+  project: tribehri
+  entity: null
+  mode: disabled
+
+datasets:
+  # Unchanged copy of paper.yaml's dialog2brain (=NeuroEngage human-human) arm. Needed because
+  # the base-architecture retrain (S1's source checkpoint) trains on this dataset.
+  dialog2brain:
+    embeddings: dialog2brain_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_no_tags
+      video: video
+  # NE-HH under genuine LOSO (added 2026-09-07). Same embeddings/modality_dirs as the
+  # dialog2brain arm above; separate NAME so adding a dataset_defaults entry for it cannot
+  # change split resolution for any existing dialog2brain row.
+  dialog2brain_loso:
+    embeddings: dialog2brain_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_no_tags
+      video: video
+  # NE "train on BOTH conditions" arms (added 2026-09-07), the NE analogue of the Marseille
+  # b2* row. Both point at datasets_clean/neuroengage_pooled, the union of the NE-HH and NE-HR
+  # cells, so pooled training draws from both conditions inside one dataset arm. Two arms
+  # differing ONLY in which split file they resolve to (b2h tests held-out HH runs, b2r tests
+  # held-out HR runs; train/validation identical fold-for-fold).
+  #
+  # CAPACITY NOTE: 45 subjects means a 46-row predictor -- 1.93B params, ~7.7 GB fp32 and
+  # ~31 GB once Adam states and grads are counted, vs ~17.5 GB for the 26-row Marseille paired
+  # runs. These rows need an 80 GB A100; submit with --gpus=A100-SXM4-80GB:1 or they may OOM on
+  # the 40 GB nodes. Under LOSO the extra rows are never used at test (a held-out subject's row
+  # is untrained), so the capacity difference affects training, not the test-time readout.
+  # Marseille pooled under LOSO (added 2026-09-07): HH'-group human runs + HR'-group robot
+  # runs, disjoint subject groups -- the Marseille analogue of neuroengage_pooled_b2*, so both
+  # corpora can be compared in the same regime. Distinct from marseille_paired_b2* (within-
+  # subject); the split files are what restrict each subject to its primary group's condition.
+  marseille_pooled_b2h: &marseille_pooled_arm
+    embeddings: marseille_paired_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker_state
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_without_tags
+      video: video
+  marseille_pooled_b2r:
+    <<: *marseille_pooled_arm
+  # Cohort-matched mixed LOSO arms (added 2026-09-07): the volume control for grid 2's
+  # pooled row. In the LOSO grid the pooled arm's extra volume is extra PEOPLE (19 subjects
+  # vs 10) at constant runs-per-subject (11.1 vs 11.2), unlike grid 1 where pooling doubled
+  # runs-per-subject. So the control halves the COHORT -- half the HH' subjects plus half the
+  # HR' subjects, all their runs -- holding runs, subjects and runs-per-subject roughly fixed
+  # (97-112 runs, 9-10 subjects, ~11 each) and varying only the participant pool's composition.
+  # floor() on both groups leaves it at or below BOTH pure arms, so a mixed win cannot be volume.
+  marseille_loso_x2h:
+    <<: *marseille_pooled_arm
+  marseille_loso_x2r:
+    <<: *marseille_pooled_arm
+  neuroengage_pooled_b2h: &neuroengage_pooled_arm
+    embeddings: neuroengage_pooled_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker_state
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_without_tags
+      video: video
+  neuroengage_pooled_b2r:
+    <<: *neuroengage_pooled_arm
+  # --- NE leave-one-RUN-out arms (added 2026-09-08) -------------------------------------
+  # Grid 3's NE panel diagonals (h2h/r2r) and Grid 2's NE pooled row (b2h/b2r), all over the
+  # same neuroengage_pooled tree. LORO, not LOSO: runs are held out, so a tested subject still
+  # has 2 of their 3 runs in training and is scored through their OWN trained readout row --
+  # the regime the 0.1848 NE-HH number came from, rebuilt at 5 folds.
+  # Built by TribeHRI/code/build_neuroengage_loro_splits.py; one shared fold assignment, so
+  # h2h and b2h are scored on identical held-out HH runs (likewise r2r/b2r).
+  # NOTE Grid 3's NE OFF-diagonals do not exist and cannot: NE-HH (sub-02..33) and NE-HR
+  # (sub-34..55) are disjoint people, so no subject has runs in both conditions.
+  # CAPACITY: h2h sees 26 subjects and r2r 19, so those fit a 40 GB GPU; b2h/b2r see all 45
+  # (46-row predictor, ~31 GB with Adam states) and need --gpus=A100-SXM4-80GB:1, same as the
+  # neuroengage_pooled_b2* rows above.
+  neuroengage_loro_h2h:
+    <<: *neuroengage_pooled_arm
+  neuroengage_loro_r2r:
+    <<: *neuroengage_pooled_arm
+  neuroengage_loro_b2h:
+    <<: *neuroengage_pooled_arm
+  neuroengage_loro_b2r:
+    <<: *neuroengage_pooled_arm
+  # --- MAR+NE cross-corpus pooled arms (added 2026-09-08), Grid 2's third row --------------
+  # ONE training set (both corpora, both conditions, 550 runs/fold) scored on all four of the
+  # grid's test columns. The four splits share train+validation fold-for-fold and differ only
+  # in `test`, and each column's test runs are lifted verbatim from the split that already
+  # defines that column elsewhere -- so "does adding the other corpus help?" is a within-column
+  # comparison against the single-corpus rows.
+  # Because train+validation alone already spans all 70 subjects in every fold, the sorted
+  # subject index is identical across the four columns: ONE trained checkpoint is exactly
+  # reusable for the other three via --eval-only. Only b2marhh is trained.
+  # CAPACITY: 70 subjects -> 71-row predictor, 2.98B params, ~48 GB with Adam states, and a
+  # ~13 GB checkpoint per fold. Requires --gpus=A100-SXM4-80GB:1.
+  mar_ne_pooled_b2marhh: &mar_ne_pooled_arm
+    embeddings: mar_ne_pooled_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker_state
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_without_tags
+      video: video
+  mar_ne_pooled_b2marhr:
+    <<: *mar_ne_pooled_arm
+  mar_ne_pooled_b2nehh:
+    <<: *mar_ne_pooled_arm
+  mar_ne_pooled_b2nehr:
+    <<: *mar_ne_pooled_arm
+  # --- Corpus-BALANCED MAR+NE arms (added 2026-09-09), the control for Sec 2.1's imbalance.
+  # Identical to mar_ne_pooled_* except that NeuroEngage's training runs are halved per subject,
+  # giving 47.3% Marseille / 52.7% NE by valid TRs instead of 33/67. Same tree, same test and
+  # validation sets, training a strict subset -- so it differs in exactly one respect.
+  # The MARSEILLE columns are the point (does pooling help once Marseille is not outvoted?).
+  # The NE columns are NOT comparable to the unbalanced arm: halving also halves each tested NE
+  # subject's own training runs, degrading their readout for an unrelated reason.
+  # --- LOSO MAR+NE arm (added 2026-09-15). Same union tree as mar_ne_pooled_*, but the split
+  # holds out SUBJECTS across all four corpus x condition groups at once, so no tested person
+  # contributes any run to training. Built by code/build_mar_ne_loso_splits.py. The four
+  # reported cells are subject_head: average transfer rows against marseille_pooled_b2*/
+  # neuroengage_pooled_b2*, so all three rows of the table share their test runs fold-for-fold.
+  mar_ne_loso:
+    <<: *mar_ne_pooled_arm
+  mar_ne_balanced_b2marhh:
+    <<: *mar_ne_pooled_arm
+  mar_ne_balanced_b2marhr:
+    <<: *mar_ne_pooled_arm
+  mar_ne_balanced_b2nehh:
+    <<: *mar_ne_pooled_arm
+  mar_ne_balanced_b2nehr:
+    <<: *mar_ne_pooled_arm
+  # Unchanged copy of paper.yaml's marseille (=Marseille human-human) arm. Not directly trained
+  # on by any condition below, kept for structural parity / future H2-H3 secondary checks.
+  marseille:
+    embeddings: marseille_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text
+      video: video
+  # MAR-HH' (Sec 2): same underlying corpus/embeddings root as marseille above -- it is a
+  # subject-subset split (marseille_human_primary_5fold.json via splits.dataset_defaults), not
+  # a separate extraction, unlike marseille_robot/neuroengage_robot's genuinely distinct roots.
+  # Was missing entirely until the turn-taking-baseline analysis first tried to use it.
+  marseille_human_primary:
+    # Repointed 2026-09-07 from the raw Marseille tree to datasets_clean/marseille_human.
+    # MAR-HH' is compared directly against MAR-HR' (s1_zeroshot_* below), and marseille_robot
+    # already reads from datasets_clean -- serving the two arms of that comparison out of
+    # different roots with different folder/suffix conventions is exactly the setup that has
+    # produced silent mismatches in this project before. Gate re-run on this cell 2026-09-07:
+    # coverage 297/297, all four model modalities 120 rows, and all distinctness pairs clean
+    # (audio_operator/audio_participant/audio, text_without_tags/text_with_tags) -- i.e. the
+    # audio-source and tagged-text defects are absent here. brain/speaker_state sit at 60 rows
+    # by design (features are 2x brain), which the gate reports as a GRID failure at --rows 120.
+    embeddings: marseille_human_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker_state
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_without_tags
+      video: video
+  # New arms (EXPERIMENT_DESIGN.md Sec 6 engineering prereq #2). Point at the datasets_clean/
+  # 2x2 grid (symlink tree over the canonical raw-brain sources), not the raw scattered trees --
+  # modality_dirs below matches datasets_clean's normalised folder+suffix naming exactly (see
+  # datasets_clean/README.md and datasets_clean/config_snippet.yaml). Note: config_snippet.yaml's
+  # own `subdir:` shorthand is NOT usable as-is (dataset_root() only resolves `embeddings`, it
+  # does not know how to join a `subdir`) -- that gap is why each cell gets its own `paths` key
+  # here instead of one shared "clean_grid" root.
+  marseille_robot:
+    embeddings: marseille_robot_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker_state
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_without_tags
+      video: video
+  neuroengage_robot:
+    embeddings: neuroengage_robot_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker_state
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_without_tags
+      video: video
+  # Marseille paired within-subject arms (EXPERIMENT_DESIGN.md Sec 2's "MAR-paired
+  # (secondary)" arm, built 2026-09-07). Both point at datasets_clean/marseille_paired, the
+  # union of the human and robot cells, so a subject's human and robot runs live in ONE dataset
+  # arm and the model uses that subject's own trained readout row rather than the generic
+  # unseen-subject fallback. Two arms differing ONLY in which split file they resolve to:
+  #   _h2h  train on a subject's human runs, test on their HELD-OUT human runs  (control)
+  #   _h2r  train on the same human runs, test on the SAME subjects' robot runs (the test)
+  # train/validation are identical fold-for-fold between the two splits, so the two runs train
+  # the same model and differ only in what they are scored on. These are plain tribe_finetune
+  # rows -- no transfer.py involvement, so force_average never applies.
+  marseille_paired_h2h: &marseille_paired_arm
+    embeddings: marseille_paired_embeddings
+    modality_dirs:
+      brain: brain
+      speaker_state: speaker_state
+      audio: audio
+      audio_operator: audio_operator
+      audio_participant: audio_participant
+      text_without_tags: text_without_tags
+      video: video
+  marseille_paired_h2r:
+    <<: *marseille_paired_arm
+  # Volume-matched 50/50 mixed arms (added 2026-09-07), removing the training-volume confound
+  # from the b2* "train both" row: b2* uses 466 runs/fold vs 230 (pure H) and 228 (pure R), and
+  # the pure arms CANNOT be scaled up (Marseille holds only 297 human / 295 robot runs), so the
+  # pooled arm is scaled down instead. m2* keeps half of b2*'s training set sampled per subject
+  # AND per condition (221-222 runs, ~8.8/subj, ~111H/110R), with validation and test taken
+  # unchanged from b2*. Two contrasts fall out of the one arm:
+  #   m2* vs b2*  same composition, same val/test, half the volume  -> isolates VOLUME
+  #   m2* vs h2h/r2r  same volume, same test  -> isolates COMPOSITION
+  # Note floor-rounding leaves m2* slightly SMALLER than the pure arms (221 vs 230), so the
+  # comparison is conservative: a mixed win cannot be attributed to more data.
+  marseille_paired_m2h:
+    <<: *marseille_paired_arm
+  marseille_paired_m2r:
+    <<: *marseille_paired_arm
+  # Reverse direction (added 2026-09-07), completing the within-subject 2x2: train on ROBOT
+  # runs, test on held-out robot (r2r) and on the same subjects' human runs (r2h). Separates
+  # "robot TEST data is noisier" (column governs) from "robot conversation is
+  # representationally different" (diagonal governs).
+  marseille_paired_r2r:
+    <<: *marseille_paired_arm
+  marseille_paired_r2h:
+    <<: *marseille_paired_arm
+  # Pooled row (added 2026-09-07): trained on BOTH conditions, tested on the same held-out
+  # runs the h2* arms scored. NOTE ~466 train runs vs ~230 for every single-condition arm,
+  # so any gain here confounds "both conditions" with "twice the data" -- a volume-matched
+  # variant is needed before reading composition into it.
+  marseille_paired_b2h:
+    <<: *marseille_paired_arm
+  marseille_paired_b2r:
+    <<: *marseille_paired_arm
+  # ---- E2 Stage 1: the richness ablation (added 2026-09-14) ----------------------------
+  # The same four paired arms, the same runs and the same splits, with every PARTNER channel
+  # replaced by its own temporal mean: each timepoint gets the run's average vector, so the
+  # partner's identity is preserved exactly and everything they did moment to moment is gone.
+  # `audio_participant` is deliberately NOT transformed -- the participant's own speech is the
+  # negative control, unchanged between conditions (richness 1.03, decodes at chance), so it
+  # has to stay intact for a drop here to mean anything.
+  #
+  # This is what makes the richness claim causal inside one corpus. Everything else is
+  # correlational: two corpora that differ in richness differ in other ways too, and the
+  # per-participant dose-response (r = +0.46) is observational. Here richness is removed and
+  # nothing else is.
+  #
+  # PREDICTION: the transfer asymmetry (interaction d_z = 1.71) collapses.
+  # FALSIFIER: it survives, meaning the model was riding on partner identity all along.
+  #
+  # Two notes for whoever extends this. (1) The `<<:` merge builds a fresh mapping per arm, so
+  # adding feature_transforms here cannot leak into the untransformed arms -- only *in-memory*
+  # mutation of a loaded alias would do that. (2) The complement (`residual`) is NOT declared:
+  # the video channel is 99.9% static energy, so a residual video
+  # arm would hand the projector a stream ~1000x smaller than it trained on and its failure
+  # would be an input-scale artefact rather than evidence. It needs per-run renormalisation
+  # first.
+  marseille_paired_h2h_pstatic: &marseille_paired_pstatic
+    <<: *marseille_paired_arm
+    feature_transforms:
+      video: static
+      audio_operator: static
+      text_without_tags: static
+  marseille_paired_h2r_pstatic:
+    <<: *marseille_paired_pstatic
+  marseille_paired_r2h_pstatic:
+    <<: *marseille_paired_pstatic
+  marseille_paired_r2r_pstatic:
+    <<: *marseille_paired_pstatic
+  # ---- E2 Stage 3: the complement (added 2026-09-14) -----------------------------------
+  # The same four arms with each partner channel mean-CENTRED instead of mean-held: the
+  # variation the partner supplied is kept, the constant that separates a robot head from a
+  # human face is gone. Exactly the complement of the *_pstatic arms, and the two provably
+  # reconstruct the original (checked to 1.9e-06).
+  #
+  # With full and empty (v(empty) = 0.128, all inputs zeroed) already known, this closes a
+  # 2x2 over the decomposition and is the only cell that can say whether the two components
+  # add or interact -- the model is non-linear, so effect(static) + effect(residual) need not
+  # equal effect(full).
+  #
+  # PREDICTION: if the constant carries ~80% of the asymmetry, as static implies, this arm
+  # should retain only ~20% of it -- an interaction near +0.010 against the full +0.0496.
+  #
+  # `residual_rescaled`, not plain `residual`: the video residual is ~30x smaller in RMS than
+  # what the projector trained on, so an un-rescaled failure would be an input-scale artifact
+  # rather than evidence about richness.
+  marseille_paired_h2h_presid: &marseille_paired_presid
+    <<: *marseille_paired_arm
+    feature_transforms:
+      video: residual_rescaled
+      audio_operator: residual_rescaled
+      text_without_tags: residual_rescaled
+  marseille_paired_h2r_presid:
+    <<: *marseille_paired_presid
+  marseille_paired_r2h_presid:
+    <<: *marseille_paired_presid
+  marseille_paired_r2r_presid:
+    <<: *marseille_paired_presid
+  # ---- Feature-alignment null (added 2026-12-11) ------------------------------------------
+  # Every input channel rotated in time within its run (circular_shift: offset 1/3-2/3 of the
+  # run, same fraction for all channels of a run). Statistics and cross-modal alignment kept,
+  # alignment to the brain broken. Trained and scored shifted. Expectation: Marseille falls to
+  # its schedule floor (~.13, the zero-input model), NeuroEngage to ~0. Same splits as the
+  # untransformed arms, so each pairs with paired_h2h_marseille / ne_loro_h2h fold by fold.
+  marseille_paired_h2h_cshift:
+    <<: *marseille_paired_arm
+    feature_transforms: &cshift_all
+      video: circular_shift
+      audio_operator: circular_shift
+      audio_participant: circular_shift
+      text_without_tags: circular_shift
+  neuroengage_loro_h2h_cshift:
+    <<: *neuroengage_pooled_arm
+    feature_transforms: *cshift_all
+
+evaluation:
+  eval_states: [production, comprehension, none, overlap, all]
+  metrics:
+    - vertexwise_correlation
+    - yeo17_network_average_correlation
+    - yeo17_network_average_signal_correlation
+
+splits:
+  seed: 2026
+  validation_runs: 8
+  output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/splits
+  # Additive override consumed by the small, backward-compatible patch to
+  # dialog2brain/tribe_finetune.py::_split_file -- lets datasets beyond the
+  # original dialog2brain/marseille pair resolve to a specific split filename instead of the
+  # hardcoded dialog2brain_tribe_10fold/marseille_transfer_10fold fallback. All three files
+  # named below live in this config's own splits.output_dir (TribeHRI/splits/), built by
+  # TribeHRI/code/build_tribehri_splits.py.
+  dataset_defaults:
+    neuroengage_robot: neuroengage_robot_5fold
+    marseille_robot: marseille_robot_primary_5fold
+    marseille_human_primary: marseille_human_primary_5fold
+    marseille_paired_h2h: marseille_paired_h2h_5fold
+    marseille_paired_h2r: marseille_paired_h2r_5fold
+    marseille_paired_r2r: marseille_paired_r2r_5fold
+    marseille_paired_r2h: marseille_paired_r2h_5fold
+    marseille_paired_m2h: marseille_paired_m2h_5fold
+    marseille_paired_m2r: marseille_paired_m2r_5fold
+    marseille_paired_b2h: marseille_paired_b2h_5fold
+    marseille_paired_b2r: marseille_paired_b2r_5fold
+    # E2 Stage 1 reuses the untransformed arms' split files verbatim -- same participants,
+    # same runs, same fold assignment. Only the feature bytes differ, which is what makes the
+    # ablation a paired comparison against the arms already on disk rather than a new grid.
+    marseille_paired_h2h_pstatic: marseille_paired_h2h_5fold
+    marseille_paired_h2r_pstatic: marseille_paired_h2r_5fold
+    marseille_paired_r2h_pstatic: marseille_paired_r2h_5fold
+    marseille_paired_r2r_pstatic: marseille_paired_r2r_5fold
+    marseille_paired_h2h_presid: marseille_paired_h2h_5fold
+    marseille_paired_h2r_presid: marseille_paired_h2r_5fold
+    marseille_paired_r2h_presid: marseille_paired_r2h_5fold
+    marseille_paired_r2r_presid: marseille_paired_r2r_5fold
+    dialog2brain_loso: dialog2brain_loso_5fold
+    neuroengage_pooled_b2h: neuroengage_pooled_b2h_5fold
+    neuroengage_pooled_b2r: neuroengage_pooled_b2r_5fold
+    marseille_pooled_b2h: marseille_pooled_b2h_5fold
+    marseille_pooled_b2r: marseille_pooled_b2r_5fold
+    marseille_loso_x2h: marseille_loso_x2h_5fold
+    marseille_loso_x2r: marseille_loso_x2r_5fold
+    neuroengage_loro_h2h: neuroengage_loro_h2h_5fold
+    neuroengage_loro_h2h_cshift: neuroengage_loro_h2h_5fold
+    marseille_paired_h2h_cshift: marseille_paired_h2h_5fold
+    neuroengage_loro_r2r: neuroengage_loro_r2r_5fold
+    neuroengage_loro_b2h: neuroengage_loro_b2h_5fold
+    neuroengage_loro_b2r: neuroengage_loro_b2r_5fold
+    mar_ne_pooled_b2marhh: mar_ne_pooled_b2marhh_5fold
+    mar_ne_pooled_b2marhr: mar_ne_pooled_b2marhr_5fold
+    mar_ne_pooled_b2nehh: mar_ne_pooled_b2nehh_5fold
+    mar_ne_pooled_b2nehr: mar_ne_pooled_b2nehr_5fold
+    mar_ne_loso: mar_ne_loso_5fold
+    mar_ne_balanced_b2marhh: mar_ne_balanced_b2marhh_5fold
+    mar_ne_balanced_b2marhr: mar_ne_balanced_b2marhr_5fold
+    mar_ne_balanced_b2nehh: mar_ne_balanced_b2nehh_5fold
+    mar_ne_balanced_b2nehr: mar_ne_balanced_b2nehr_5fold
+
+# Linear-ridge ablation sweep is out of scope for TribeHRI -- empty features list makes
+# dialog2brain.manifest.build_manifest emit zero linear_ridge rows (see manifest.py:
+# `_linear_conditions([])` returns [] because `range(1, len(features)+1)` is empty).
+linear:
+  features: []
+  # Below: unchanged copy of paper.yaml's linear ridge fit config -- run_condition() needs
+  # these regardless of `features` (only manifest.py's auto-sweep reads `features`). Was
+  # missing entirely (tribehri.yaml never ran a linear_ridge row before the turn-taking
+  # baseline analysis), causing a bare KeyError on ridge_alphas for every non-dialog2brain/
+  # non-marseille dataset (those two happened to be run via paper.yaml instead, masking the gap).
+  ridge_alphas: [0.01, 0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0, 100000.0, 1000000.0, 10000000.0]
+  method: banded
+  banded:
+    n_iter: 20
+    n_targets_batch: 500
+    max_cv_splits: 5
+    random_state: 0
+    two_stage: true
+    perc_top_voxels: 60
+    hg_max_iter: 10
+    stage2_cv: 5
+
+tribe:
+  folds: 10
+  seed: 33
+  window_trs: 100
+  stride_trs: 100
+  jitter_trs: 10
+  batch_size: 8
+  num_workers: 4
+  max_epochs: 30
+  lr: 0.0001
+  accelerator: auto
+  devices: 1
+  precision: bf16-mixed
+  speaker_state_weight: 0.1
+  speaker_state_classes: 4
+  # Unchanged copy of paper.yaml's finetune_conditions (architecture definitions are shared
+  # vocabulary, not paper-specific results) -- needed so full_train_dual_audio_linear_fusion
+  # and full_train_merged_audio resolve by name for _condition()/_architecture_for_source().
+  finetune_conditions:
+    - {name: full_train_dual_token, modalities: [text_without_tags, audio_operator, audio_participant, video], masks: [], allow_pretrained_projector_mismatch: true}
+    - {name: dialog2brain_comprehension_mask, modalities: [text_without_tags, audio_operator, audio_participant, video], audio_fusion: linear, speaker_state_supervision: true, masks: [comprehension]}
+    - {name: dialog2brain_production_mask, modalities: [text_without_tags, audio_operator, audio_participant, video], audio_fusion: linear, speaker_state_supervision: true, masks: [production]}
+    - {name: full_train_dual_audio_linear_fusion, modalities: [text_without_tags, audio_operator, audio_participant, video], audio_fusion: linear}
+    - {name: full_train_dual_token_speaker_state_supervised, modalities: [text_without_tags, audio_operator, audio_participant, video], speaker_state_supervision: true, allow_pretrained_projector_mismatch: true}
+    - {name: full_train_merged_audio, modalities: [text_without_tags, audio, video], masks: []}
+    - {name: dialog2brain, modalities: [text_without_tags, audio_operator, audio_participant, video], audio_fusion: linear, speaker_state_supervision: true}
+    - {name: dialog2brain_random_init, modalities: [text_without_tags, audio_operator, audio_participant, video], audio_fusion: linear, speaker_state_supervision: true, masks: [], pretrained: false}
+    # Random-init twin of full_train_dual_audio_linear_fusion (the paper's architecture), for the
+    # TRIBE-initialisation control. The existing dialog2brain_random_init is NOT usable here: it
+    # carries speaker_state_supervision, so comparing it against our arms would vary two factors.
+    - {name: dual_audio_linear_fusion_random_init, modalities: [text_without_tags, audio_operator, audio_participant, video], audio_fusion: linear, pretrained: false}
+  # Two job families, both plain tribe_finetune.py runs (no checkpoint-continuation machinery
+  # needed for either -- both are "pretrained: true" default, i.e. initialized straight from
+  # best.ckpt via the dual-audio projector-copy adapter in load_checkpoint_partial):
+  #   1. The base-architecture retrain (EXPERIMENT_DESIGN.md engineering prereq #1) -- 10 folds
+  #      on NE-HH (dataset=dialog2brain), reusing dialog2brain_tribe_10fold unchanged via the
+  #      per-row `set` override that points splits.output_dir back at tribev2's own
+  #      outputs/splits/ for this row only. This becomes S1's source checkpoint under
+  #      paths.dialog2brain_best_checkpoint_dir above.
+  #   2. S2 ("HR-only, no HH prior") for NE-HR and MAR-HR' -- 5 folds each (overriding the
+  #      global tribe.folds=10 via the per-item `folds` key, a small additive extension to
+  #      manifest.py), trained directly on the robot arms with the new 5-fold
+  #      LOSO splits (resolved through splits.dataset_defaults above). train_dataset/eval_dataset
+  #      per-item overrides are the other additive manifest.py extension this relies on.
+  manifest_conditions:
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: base_retrain_neuroengage_human
+      output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribehri_base_retrain
+      set: "splits.output_dir=/nobackup/proj/disk/naiss2025-22-767/personal/caldasr/dialog2brain/tribev2/outputs/splits"
+    # TRIBE-initialisation control (added 2026-09-11 after the supervisor meeting). We know the
+    # pretrained checkpoint helps on human conversation; whether it helps on ROBOT conversation was
+    # never tested, and every transfer claim in the paper starts from it. Four arms give the full
+    # init x partner 2x2 against the TRIBE-init arms already on disk, in the same pipeline and on
+    # the same folds -- so the human cells also re-verify the known effect rather than importing it.
+    - condition: dual_audio_linear_fusion_random_init
+      run_name: randinit_marseille_paired_h2h
+      train_dataset: marseille_paired_h2h
+      eval_dataset: marseille_paired_h2h
+      folds: 5
+    - condition: dual_audio_linear_fusion_random_init
+      run_name: randinit_marseille_paired_r2r
+      train_dataset: marseille_paired_r2r
+      eval_dataset: marseille_paired_r2r
+      folds: 5
+    - condition: dual_audio_linear_fusion_random_init
+      run_name: randinit_neuroengage_loro_h2h
+      train_dataset: neuroengage_loro_h2h
+      eval_dataset: neuroengage_loro_h2h
+      folds: 5
+    - condition: dual_audio_linear_fusion_random_init
+      run_name: randinit_neuroengage_loro_r2r
+      train_dataset: neuroengage_loro_r2r
+      eval_dataset: neuroengage_loro_r2r
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: s2_hronly_neuroengage_robot
+      train_dataset: neuroengage_robot
+      eval_dataset: neuroengage_robot
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: s2_hronly_marseille_robot
+      train_dataset: marseille_robot
+      eval_dataset: marseille_robot
+      folds: 5
+    # Within-corpus S1 source (added 2026-09-07). The existing S1 rows all start from the
+    # NE-HH checkpoint, so for Marseille "human -> robot" is confounded with "NE -> Marseille".
+    # Training the SAME architecture on MAR-HH' gives a Marseille-native source, making
+    # s1mar_zeroshot_marseille_robot the within-corpus analogue of s1_zeroshot_neuroengage_robot.
+    # It also supplies its own held-out MAR-HH' score, which is what tells us whether this
+    # source starts near Marseille's ceiling (the NE-HH source does not -- it reaches only
+    # 0.0880 on MAR-HH' against a ~0.145 direct-training ceiling, leaving little dynamic range
+    # for a robot effect to show up in).
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: s1src_marseille_human_primary
+      train_dataset: marseille_human_primary
+      eval_dataset: marseille_human_primary
+      folds: 5
+    # NE-HH under LOSO -- the confound-matched NE-HH ceiling. Every other NE-HH number is
+    # either the non-LOSO 0.1848 or the 0.0869 generic-readout proxy (an upper bound, since
+    # its trunk still saw the test subjects). This is the train-HH -> test-HH cell of the NE 2x2.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ne_hh_loso
+      train_dataset: dialog2brain_loso
+      eval_dataset: dialog2brain_loso
+      folds: 5
+    # Marseille pooled-LOSO training rows (the b2* row of the Marseille LOSO table).
+    # Volume-matched mixed arms (the confound control for the b2* row).
+    # E2 Stage 1 (added 2026-09-14): the richness ablation. Same condition, same folds and the
+    # same splits as the four untransformed paired arms, so each cell pairs directly against
+    # its counterpart already on disk (h2h 0.2590, h2r 0.2017, r2h 0.1834, r2r 0.2211) and the
+    # interaction can be recomputed the same way. Marseille-only, so sub-46 does not touch it
+    # and it runs independently of the NeuroEngage retraining tail.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: pstatic_marseille_paired_h2h
+      train_dataset: marseille_paired_h2h_pstatic
+      eval_dataset: marseille_paired_h2h_pstatic
+      folds: 5
+    # train_dataset == eval_dataset for every cell: the human/robot cross lives entirely in the
+    # split file (marseille_paired_h2r_5fold trains on 230 human runs and tests on 59 robot
+    # ones), so naming two different datasets here would apply the cross twice.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: pstatic_marseille_paired_h2r
+      train_dataset: marseille_paired_h2r_pstatic
+      eval_dataset: marseille_paired_h2r_pstatic
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: pstatic_marseille_paired_r2h
+      train_dataset: marseille_paired_r2h_pstatic
+      eval_dataset: marseille_paired_r2h_pstatic
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: pstatic_marseille_paired_r2r
+      train_dataset: marseille_paired_r2r_pstatic
+      eval_dataset: marseille_paired_r2r_pstatic
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: presid_marseille_paired_h2h
+      train_dataset: marseille_paired_h2h_presid
+      eval_dataset: marseille_paired_h2h_presid
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: presid_marseille_paired_h2r
+      train_dataset: marseille_paired_h2r_presid
+      eval_dataset: marseille_paired_h2r_presid
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: presid_marseille_paired_r2h
+      train_dataset: marseille_paired_r2h_presid
+      eval_dataset: marseille_paired_r2h_presid
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: presid_marseille_paired_r2r
+      train_dataset: marseille_paired_r2r_presid
+      eval_dataset: marseille_paired_r2r_presid
+      folds: 5
+    # E2 controls (added 2026-09-14), both needed to read the ablation at all.
+    #
+    # ctrl_* -- the SAME four untransformed arms, retrained today. The pstatic arms above are
+    # being compared against numbers trained weeks ago, so part of the 1-3% they move is
+    # ordinary run-to-run variance rather than the ablation. Without a same-day baseline the
+    # interaction drop (1.71 -> 1.31) cannot be attributed to anything.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ctrl_marseille_paired_h2h
+      train_dataset: marseille_paired_h2h
+      eval_dataset: marseille_paired_h2h
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ctrl_marseille_paired_h2r
+      train_dataset: marseille_paired_h2r
+      eval_dataset: marseille_paired_h2r
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ctrl_marseille_paired_r2h
+      train_dataset: marseille_paired_r2h
+      eval_dataset: marseille_paired_r2h
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ctrl_marseille_paired_r2r
+      train_dataset: marseille_paired_r2r
+      eval_dataset: marseille_paired_r2r
+      folds: 5
+    # frozeneval_* -- submitted with --eval-only against checkpoints symlinked from the
+    # untransformed arms, and scored on the frozen inputs. This is the apples-to-apples
+    # comparison with Shapley, which is also an inference-time switch-off of a model trained
+    # WITH the channel. It exists to explain a 16x discrepancy: Shapley says the three partner
+    # channels are worth ~0.08 of accuracy, and retraining without them cost 0.005. If this
+    # drops by ~0.08 the gap is the refitted model compensating; if it drops by 0.005 then
+    # Shapley is overstating what those channels carry, which is the larger problem.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: frozeneval_marseille_paired_h2h
+      train_dataset: marseille_paired_h2h_pstatic
+      eval_dataset: marseille_paired_h2h_pstatic
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: frozeneval_marseille_paired_h2r
+      train_dataset: marseille_paired_h2r_pstatic
+      eval_dataset: marseille_paired_h2r_pstatic
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: frozeneval_marseille_paired_r2h
+      train_dataset: marseille_paired_r2h_pstatic
+      eval_dataset: marseille_paired_r2h_pstatic
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: frozeneval_marseille_paired_r2r
+      train_dataset: marseille_paired_r2r_pstatic
+      eval_dataset: marseille_paired_r2r_pstatic
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: paired_m2h_marseille
+      train_dataset: marseille_paired_m2h
+      eval_dataset: marseille_paired_m2h
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: paired_m2r_marseille
+      train_dataset: marseille_paired_m2r
+      eval_dataset: marseille_paired_m2r
+      folds: 5
+    # Cohort-matched mixed LOSO (volume control for grid 2's pooled row).
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_loso_x2h
+      train_dataset: marseille_loso_x2h
+      eval_dataset: marseille_loso_x2h
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_loso_x2r
+      train_dataset: marseille_loso_x2r
+      eval_dataset: marseille_loso_x2r
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_pooled_b2h
+      train_dataset: marseille_pooled_b2h
+      eval_dataset: marseille_pooled_b2h
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_pooled_b2r
+      train_dataset: marseille_pooled_b2r
+      eval_dataset: marseille_pooled_b2r
+      folds: 5
+    # --- NE pooled LOSO arms. These were trained on 2026-09-07 from a one-off manifest and
+    #     never had a condition entry here, so code/submit_e0c_retry.sh could not see them and
+    #     they still carry sub-46_run-01 in their training folds. They are the source of the
+    #     artifact's daggered NE LOSO pooled cells (0.0927 / 0.1030) and of row 2 of the LOSO
+    #     big table, so they are declared here and retrained. Added 2026-09-15.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ne_pooled_b2h
+      train_dataset: neuroengage_pooled_b2h
+      eval_dataset: neuroengage_pooled_b2h
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ne_pooled_b2r
+      train_dataset: neuroengage_pooled_b2r
+      eval_dataset: neuroengage_pooled_b2r
+      folds: 5
+    # --- NE LORO arms (added 2026-09-08): Grid 3's NE diagonals + Grid 2's NE pooled row.
+    #     h2h/r2r are the pure arms; b2h/b2r share train+validation fold-for-fold and differ
+    #     only in which condition's held-out runs they are scored on, exactly as the Marseille
+    #     paired b2* pair does. Submit b2h/b2r on an 80 GB A100 (46-row predictor).
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ne_loro_h2h
+      train_dataset: neuroengage_loro_h2h
+      eval_dataset: neuroengage_loro_h2h
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ne_loro_r2r
+      train_dataset: neuroengage_loro_r2r
+      eval_dataset: neuroengage_loro_r2r
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ne_loro_b2h
+      train_dataset: neuroengage_loro_b2h
+      eval_dataset: neuroengage_loro_b2h
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: ne_loro_b2r
+      train_dataset: neuroengage_loro_b2r
+      eval_dataset: neuroengage_loro_b2r
+      folds: 5
+    # --- MAR+NE pooled row (added 2026-09-08). ONLY b2marhh is actually trained; the other
+    #     three rows are scored with --eval-only against a symlink to b2marhh's checkpoints
+    #     (identical subject index, identical train/validation -- see the datasets comment).
+    #     Training all four would be 15 redundant 80 GB jobs and ~200 GB of duplicate
+    #     checkpoints for bit-identical models.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_b2marhh
+      train_dataset: mar_ne_pooled_b2marhh
+      eval_dataset: mar_ne_pooled_b2marhh
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_b2marhr
+      train_dataset: mar_ne_pooled_b2marhr
+      eval_dataset: mar_ne_pooled_b2marhr
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_b2nehh
+      train_dataset: mar_ne_pooled_b2nehh
+      eval_dataset: mar_ne_pooled_b2nehh
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_b2nehr
+      train_dataset: mar_ne_pooled_b2nehr
+      eval_dataset: mar_ne_pooled_b2nehr
+      folds: 5
+    # --- LOSO MAR+NE arm (added 2026-09-15). One model, four columns: the columns are scored
+    #     through transfer rows (subject_head: average) against the per-corpus LOSO eval
+    #     datasets, not from this arm's own test set, because under LOSO a tested subject's
+    #     readout row never receives gradient. 71-row predictor -> A100-SXM4-80GB.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_loso
+      train_dataset: mar_ne_loso
+      eval_dataset: mar_ne_loso
+      folds: 5
+    # --- Corpus-balanced MAR+NE control (2026-09-09). Same train-once/score-four-times scheme
+    #     as the unbalanced row: only b2marhh trains; the rest are --eval-only against a symlink.
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_bal_b2marhh
+      train_dataset: mar_ne_balanced_b2marhh
+      eval_dataset: mar_ne_balanced_b2marhh
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_bal_b2marhr
+      train_dataset: mar_ne_balanced_b2marhr
+      eval_dataset: mar_ne_balanced_b2marhr
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_bal_b2nehh
+      train_dataset: mar_ne_balanced_b2nehh
+      eval_dataset: mar_ne_balanced_b2nehh
+      folds: 5
+    - condition: full_train_dual_audio_linear_fusion
+      run_name: mar_ne_bal_b2nehr
+      train_dataset: mar_ne_balanced_b2nehr
+      eval_dataset: mar_ne_balanced_b2nehr
+      folds: 5
+  # Corrected relative to paper.yaml (EXPERIMENT_DESIGN.md Sec 1): the manuscript's actual
+  # Table-1 "ours" model is full_train_dual_audio_linear_fusion, not the speaker-state-
+  # supervised `dialog2brain` condition paper.yaml points at. This is what makes
+  # source_weights: dialog2brain_best (in transfer.conditions below) resolve to the right
+  # architecture AND the right checkpoint dir (paths.dialog2brain_best_checkpoint_dir above),
+  # with zero changes to dialog2brain/transfer.py itself.
+  best_architecture:
+    name: full_train_dual_audio_linear_fusion
+    modalities: [text_without_tags, audio_operator, audio_participant, video]
+    audio_fusion: linear
+
+# Modality Shapley (added 2026-09-09). Each job addresses a tribe_finetune arm by its OUTPUT
+# folder via checkpoint_dir -- every arm shares one condition name and is distinguished only by
+# run_name, so the legacy <best_checkpoint_dir>/<condition>/ layout cannot reach any of them.
+#
+# eval_state is "all" only: Marseille speaker_state labels are constant on the paired arms, so
+# comprehension/production Shapley would be all-NaN there, and the NE arms are included for the
+# same contrast so they are kept identical.
+#
+# Distinct output_dir per cell is REQUIRED: run_shapley_modality writes to
+# <output_dir>/shapley_modality/<condition>/fold-N/, and <condition> is the same string for all
+# eight arms -- without it they would overwrite one another.
+#
+# All eight are LORO arms with trained per-subject readout rows, so no subject_head override.
+explainability:
+  methods: [shapley_modality]
+  jobs:
+    # P1 pooled model, human test
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: marseille_paired_b2h, eval_state: "comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/paired_b2h_marseille,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/paired_b2h}
+    # P1 pooled model, robot test
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: marseille_paired_b2r, eval_state: "comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/paired_b2r_marseille,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/paired_b2r}
+    # P2 human-trained, human test
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: marseille_paired_h2h, eval_state: "comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/paired_h2h_marseille,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/paired_h2h}
+    # P2 robot-trained, human test
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: marseille_paired_r2h, eval_state: "comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/paired_r2h_marseille,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/paired_r2h}
+    # P3 matched-speech control
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: neuroengage_loro_h2h, eval_state: "comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/ne_loro_h2h,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/ne_h2h}
+    # P3 matched-speech control
+    # eval_state gained "all" on 2026-09-16. explainability.py:645 writes state != "all" to
+    # <cond>/state-<state>/fold-N and "all" to <cond>/fold-N, and shapley_contrast.py:72 reads
+    # the top-level fold-N for every all-timepoint contrast. This arm's checkpoint was replaced
+    # on 09-14, so a re-run under the old "comprehension,production" refreshed the two state
+    # subdirectories and left the all-timepoint maps at their Sep 9 values -- stale, and looking
+    # current because the arm's directory mtime had moved. Same fix on ne_b2h and ne_b2r below.
+    # ne_h2h is deliberately NOT changed: its checkpoint is Sep 8 and was never retrained.
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: neuroengage_loro_r2r, eval_state: "all,comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/ne_loro_r2r,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/ne_r2r}
+    # completes the 2x2
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: marseille_paired_h2r, eval_state: "comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/paired_h2r_marseille,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/paired_h2r}
+    # completes the 2x2
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: marseille_paired_r2r, eval_state: "comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/paired_r2r_marseille,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/paired_r2r}
+
+    # --- NE counterpart of the paired_b2h/b2r contrast (added 2026-09-09) ---------------
+    # ONE model trained on both conditions, scored on human vs robot test runs. This is the
+    # correct control for that contrast: model FIXED, only the data varies -- and in NE the
+    # only input stream that differs between conditions is video, because the robot is silent.
+    # The ne_h2h/ne_r2r diagonal already present above varies model AND data simultaneously,
+    # so it is NOT a counterpart to either Marseille contrast; it is the encodability
+    # comparison. NE cannot match the paired_h2h/r2h contrast at all: its human- and
+    # robot-trained cohorts have zero subject overlap, so a robot-trained NE model scored on
+    # NE human runs has no trained readout row for any of them.
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: neuroengage_loro_b2h, eval_state: "all,comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/ne_loro_b2h,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/ne_b2h}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       eval_dataset: neuroengage_loro_b2r, eval_state: "all,comprehension,production", folds: 5,
+       checkpoint_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/tribe_finetune/ne_loro_b2r,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/ne_b2r}
+
+    # --- LOSO 2x2, both corpora (added 2026-09-11) ------------------------------------
+    # Makes the Shapley block regime-matched to the generalisation block: the analysis plan's
+    # LOSO grid is the only cell of the design both corpora populate, so the channel
+    # decomposition has to be computed there and not on Marseille's LORO paired arms.
+    #
+    # These are addressed by transfer_condition, NOT checkpoint_dir: every arm is a
+    # zero-shot/eval-only row (train_dataset: none), so run_shapley_modality takes the
+    # _load_transfer_zero_shot_fold path and picks up the same averaged readout row the
+    # accuracy tables were scored through (explainability.py:199 -- force_average fires on
+    # subject_head: average OR native_dataset != eval dataset; all eight satisfy one or
+    # the other). Addressing them by checkpoint_dir instead would score held-out subjects
+    # through an untrained row and reintroduce the 5-19% handicap.
+    #
+    # output_condition becomes the transfer_condition name, so these land in
+    # <output_dir>/shapley_modality/<transfer_condition>/fold-N/ -- distinct from the LORO
+    # arms' full_train_dual_audio_linear_fusion subdirectory even where output_dir is reused.
+    #
+    # eval_state "all" matches the 8 LORO arms on disk and the all-timepoint Fisher-z that
+    # every contrast in outputs/paper_stats/ is computed on.
+
+    # Marseille LOSO, predicting human (matched vs mismatched training)
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_hh_loso_avgsubj, eval_dataset: marseille_human_primary,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/loso_mar_h2h}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: s2mar_rev_zeroshot_mar_hh, eval_dataset: marseille_human_primary,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/loso_mar_r2h}
+    # Marseille LOSO, predicting robot
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: s2_mar_robot_avgsubj, eval_dataset: marseille_robot,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/loso_mar_r2r}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: s1mar_zeroshot_marseille_robot, eval_dataset: marseille_robot,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/loso_mar_h2r}
+    # NeuroEngage LOSO, predicting human
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: ne_hh_loso_avgsubj, eval_dataset: dialog2brain_loso,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/loso_ne_h2h}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: s2rev_zeroshot_dialog2brain, eval_dataset: dialog2brain_loso,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/loso_ne_r2h}
+    # NeuroEngage LOSO, predicting robot -- the cell the informational account predicts
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: s2_ne_robot_avgsubj, eval_dataset: neuroengage_robot,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/loso_ne_r2r}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: ne_hh_loso_zeroshot_ne_robot, eval_dataset: neuroengage_robot,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/loso_ne_h2r}
+
+    # --- Pooled (Experiment 3) arms, LOSO (added 2026-09-16) --------------------------
+    # Channel decomposition of the pooling result in 05_results.tex sec:pooling. For each
+    # of the four test columns, the own-corpus pooled model and the joint MAR+NE model,
+    # scored on the SAME held-out runs -- so Shapley(joint) - Shapley(own) is paired within
+    # participant and differs only in the training set, exactly as the accuracy contrast in
+    # outputs/paper_stats/loso_bigtable.csv does.
+    #
+    # What this answers, and what it does NOT. A pooled model is committed to neither
+    # partner by construction, so there is no condition contrast in these arms and they are
+    # NOT a substitute for the loso_mar_*/loso_ne_* 2x2 above. What they give is which
+    # channel NeuroEngage's +18.6% / +11.3% joint-training gain arrives through, and whether
+    # Marseille's equivalence-established null is flat across all four channels.
+    #
+    # Every contrast is WITHIN a column, which is what keeps this clear of the
+    # stimulus-independent component (05_results.tex sec:floor): the two rows of a column
+    # share a test set, so the floor is common to both and cancels. Do not contrast across
+    # columns here any more than in the accuracy table.
+    #
+    # Addressed by transfer_condition, not checkpoint_dir, for the reason given in the LOSO
+    # block above -- all twelve Experiment-3 cells are declared `subject_head: average,
+    # train_dataset: none`, so force_average fires and they pick up the same averaged readout
+    # row the accuracy tables used.
+    #
+    # Sensitivity warning: Marseille's LOSO columns are n=13 and n=12 against n=25 for the
+    # LORO paired arms, so a null in the two mar_ columns is weak evidence, not a result.
+    # Marseille, human column
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_pooled_b2h_avgsubj, eval_dataset: marseille_pooled_b2h,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_mar_h_own}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_ne_loso_mar_hh, eval_dataset: marseille_pooled_b2h,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_mar_h_joint}
+    # Marseille, robot column
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_pooled_b2r_avgsubj, eval_dataset: marseille_pooled_b2r,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_mar_r_own}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_ne_loso_mar_hr, eval_dataset: marseille_pooled_b2r,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_mar_r_joint}
+    # NeuroEngage, human column -- the +18.6% cell
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: ne_pooled_b2h_avgsubj, eval_dataset: neuroengage_pooled_b2h,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_ne_h_own}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_ne_loso_ne_hh, eval_dataset: neuroengage_pooled_b2h,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_ne_h_joint}
+    # NeuroEngage, robot column -- the +11.3% cell
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: ne_pooled_b2r_avgsubj, eval_dataset: neuroengage_pooled_b2r,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_ne_r_own}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_ne_loso_ne_hr, eval_dataset: neuroengage_pooled_b2r,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_ne_r_joint}
+
+    # --- Cross-corpus row of the Experiment 3 grid (added 2026-09-16) -------------------
+    # Completes the 3x4 grid in Shapley. Added to settle *why* the joint model's empty
+    # coalition on NeuroEngage is 7.5x the NE-only model's (.0105 vs .0014), which accounts
+    # for 59% / 87% of the two pooling gains (D22). Two accounts fit that fact equally well
+    # on the evidence so far:
+    #   (A) Marseille's block-schedule prior travels -- the joint model learned a
+    #       stimulus-independent response where it pays (61-67% of a Marseille cell) and
+    #       still emits it on NeuroEngage.
+    #   (B) the pooled readout's generic row is simply more generic, fitted over 70
+    #       participants across two corpora rather than 41 within one, so it emits a more
+    #       mean-like output. This would happen with ANY second corpus.
+    # The spatial test was suggestive but not decisive: the joint model's NE floor matches
+    # Marseille's floor pattern at r=.44 against a .14 baseline, but that baseline is NE's
+    # own near-zero floor and is noise-dominated, so it is a weak control.
+    #
+    # mar_pooled_loso_ne_* is the discriminating cell: a model that never saw NeuroEngage,
+    # evaluated on it. A floor near .01 carrying the Marseille pattern confirms (A) -- the
+    # prior travels without any pooling at all. A floor near 0 means the rise needs the two
+    # corpora trained TOGETHER, which is (B).
+    # ne_pooled_loso_mar_* is the symmetric control: if the floor follows the training
+    # corpus rather than the test data, an NE-trained model on Marseille should show a LOW
+    # floor where Marseille-trained models show ~.10.
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_pooled_loso_ne_hh, eval_dataset: neuroengage_pooled_b2h,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_ne_h_cross}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: mar_pooled_loso_ne_hr, eval_dataset: neuroengage_pooled_b2r,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_ne_r_cross}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: ne_pooled_loso_mar_hh, eval_dataset: marseille_pooled_b2h,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_mar_h_cross}
+    - {method: shapley_modality, condition: full_train_dual_audio_linear_fusion,
+       transfer_condition: ne_pooled_loso_mar_hr, eval_dataset: marseille_pooled_b2r,
+       eval_state: "all", folds: 5,
+       output_dir: /nobackup/proj/disk/naiss2025-22-767/personal/caldasr/TribeHRI/outputs/interpretability/pooled_mar_r_cross}
+
+transfer:
+  folds: 5
+  conditions:
+    # --- S0: TRIBE v2 pretrained, frozen, zero-shot floor (full_train_merged_audio per Sec 1,
+    #     resolved automatically by transfer.py's _architecture_for_source for
+    #     source_weights=tribe_pretrained -- unmodified existing logic). ---
+    - {name: s0_zeroshot_neuroengage_robot, source_weights: tribe_pretrained, train_dataset: none, eval_dataset: neuroengage_robot}
+    - {name: s0_zeroshot_marseille_robot, source_weights: tribe_pretrained, train_dataset: none, eval_dataset: marseille_robot}
+    # --- S1: NE-HH-finetuned checkpoint (base retrain above), zero-shot on HR test folds. Not
+    #     explicitly required by Task 5's checklist (only S0/S2/S3 are), included anyway since
+    #     it is EXPERIMENT_DESIGN.md Sec 3's fourth matrix cell and S1's own zero-shot number is
+    #     H2's headline comparison (S1 vs S0). Depends on the base retrain's checkpoints. ---
+    - {name: s1_zeroshot_neuroengage_robot, source_weights: dialog2brain_best, train_dataset: none, eval_dataset: neuroengage_robot}
+    - {name: s1_zeroshot_marseille_robot, source_weights: dialog2brain_best, train_dataset: none, eval_dataset: marseille_robot}
+    # --- MAR-HH' controls (added 2026-09-07). The 100%-vs-53% S1 transfer-efficiency gap
+    #     between NE-HR and MAR-HR' currently confounds robot fidelity with corpus/domain
+    #     shift, because S1's source (NE-HH) shares a corpus with NE-HR but not with MAR-HR'.
+    #     Evaluating the SAME S1 checkpoint on MAR-HH' holds corpus, language, scanner and
+    #     protocol fixed and varies only the interlocutor, so s1_zeroshot_marseille_human_primary
+    #     vs s1_zeroshot_marseille_robot isolates the robot effect within Marseille. The s0 row
+    #     is the matched floor for that pair (same role S0 plays for the robot arms).
+    #     Eval-only: train_dataset none, no new checkpoints. Note MAR-HH' speaker_state labels
+    #     are constant (see NOTES), so only eval_state all/none will be non-NaN -- `all` is the
+    #     number this comparison uses.
+    - {name: s0_zeroshot_marseille_human_primary, source_weights: tribe_pretrained, train_dataset: none, eval_dataset: marseille_human_primary}
+    - {name: s1_zeroshot_marseille_human_primary, source_weights: dialog2brain_best, train_dataset: none, eval_dataset: marseille_human_primary}
+    # --- Within-corpus human->robot transfer (added 2026-09-07). MAR-HH'-trained source,
+    #     zero-shot on MAR-HR'. Same corpus, language, scanner and protocol on both sides;
+    #     disjoint HH'/HR' subject groups, so force_average applies exactly as it does for
+    #     every other zero-shot row here. Compare against MAR-HR''s own direct-training
+    #     ceiling (S2 = 0.1455) the way s1_zeroshot_neuroengage_robot (0.0906) compares
+    #     against NE-HR's (S2 = 0.0904).
+    - {name: s1mar_zeroshot_marseille_robot, source_weights: mar_hh_primary_best, train_dataset: none, eval_dataset: marseille_robot}
+    # --- NE 2x2 reverse cell (added 2026-09-07): NE-HR-trained (S2, no HH prior), zero-shot
+    #     on NE-HH. eval_dataset is dialog2brain_loso, not dialog2brain, so this cell and the
+    #     ne_hh_loso diagonal cell are scored on the SAME test folds. NE-HH and NE-HR are
+    #     disjoint cohorts (sub-01..33 vs sub-34..55), so this is genuinely zero-shot -- but it
+    #     also means the NE off-diagonals confound condition with cohort, unlike Marseille's
+    #     within-subject grid. Interpret accordingly.
+    - {name: s2rev_zeroshot_dialog2brain, source_weights: s2_neuroengage_robot, train_dataset: none, eval_dataset: dialog2brain_loso}
+    # --- Untrained-readout diagnostic (added 2026-09-07). Under LOSO, tribe_finetune scores a
+    #     held-out subject through THAT SUBJECT's readout row, which never received gradient
+    #     (verified: all 6 held-out rows in ne_hh_loso/fold-0 are byte-identical at norm
+    #     143.3712, vs ~143.69 for trained subjects and 143.169 for the trained generic row).
+    #     Transfer-path cells instead get the trained generic row via force_average. So every
+    #     LOSO diagonal cell is handicapped relative to every off-diagonal cell. These rows
+    #     rescore the same checkpoints with subject_head: average -- same weights, same test
+    #     folds, only the readout row changes -- to size that handicap.
+    - {name: ne_hh_loso_avgsubj, source_weights: ne_hh_loso, subject_head: average, train_dataset: none, eval_dataset: dialog2brain_loso}
+    - {name: s2_ne_robot_avgsubj, source_weights: s2_neuroengage_robot, subject_head: average, train_dataset: none, eval_dataset: neuroengage_robot}
+    - {name: s2_mar_robot_avgsubj, source_weights: s2_marseille_robot, subject_head: average, train_dataset: none, eval_dataset: marseille_robot}
+    - {name: mar_hh_loso_avgsubj, source_weights: mar_hh_primary_best, subject_head: average, train_dataset: none, eval_dataset: marseille_human_primary}
+    # Missing cell of the Marseille LOSO table: MAR-HR'-trained (S2, no HH prior), zero-shot on
+    # MAR-HH'. Disjoint subject groups, so force_average applies from native != eval anyway;
+    # subject_head is stated explicitly for parity with the other cells.
+    - {name: s2mar_rev_zeroshot_mar_hh, source_weights: s2_marseille_robot, subject_head: average, train_dataset: none, eval_dataset: marseille_human_primary}
+    # --- Grid 1b HH->HR, corrected source (added 2026-09-08). The existing
+    #     s1_zeroshot_neuroengage_robot row sources the 10-fold NON-LOSO base retrain (all 26
+    #     NE-HH subjects, more data, different fold scheme), so it is not comparable to the
+    #     ne_hh_loso_avgsubj diagonal beside it in the grid. This row rescores the 5-fold LOSO
+    #     NE-HH checkpoints instead, making the cell source-matched to its own diagonal.
+    #     ne_hh_loso is already a registered source (architecture/checkpoint/native-dataset all
+    #     resolve), and native (dialog2brain_loso) != eval, so force_average applies on its own.
+    - {name: ne_hh_loso_zeroshot_ne_robot, source_weights: ne_hh_loso, subject_head: average, train_dataset: none, eval_dataset: neuroengage_robot}
+    # --- Grid 2 cross-corpus off-diagonals (2026-09-09). Each corpus's pooled LORO model
+    #     scored on the OTHER corpus's held-out runs, on exactly the test sets the pooled and
+    #     pure rows already use. These test subjects contribute no runs to the source model's
+    #     training, so they are necessarily read through the trained generic row (force_average
+    #     applies automatically since native != eval; stated explicitly for parity). They are
+    #     therefore a DIFFERENT measurement from the eight filled Grid 2 cells and belong in
+    #     their own table, not in the matrix -- expect the ~0.09 generic-readout regime.
+    - {name: marpooled_zeroshot_ne_hh, source_weights: mar_pooled_loro, subject_head: average, train_dataset: none, eval_dataset: neuroengage_loro_b2h}
+    - {name: marpooled_zeroshot_ne_hr, source_weights: mar_pooled_loro, subject_head: average, train_dataset: none, eval_dataset: neuroengage_loro_b2r}
+    - {name: nepooled_zeroshot_mar_hh, source_weights: ne_pooled_loro, subject_head: average, train_dataset: none, eval_dataset: marseille_paired_b2h}
+    - {name: nepooled_zeroshot_mar_hr, source_weights: ne_pooled_loro, subject_head: average, train_dataset: none, eval_dataset: marseille_paired_b2r}
+    # Pooled-row rescoring through the trained generic row, for both corpora (pooled rows are
+    # LOSO tribe_finetune runs too, so they carry the same untrained-readout handicap).
+    - {name: ne_pooled_b2h_avgsubj, source_weights: ne_pooled_b2h, subject_head: average, train_dataset: none, eval_dataset: neuroengage_pooled_b2h}
+    - {name: ne_pooled_b2r_avgsubj, source_weights: ne_pooled_b2r, subject_head: average, train_dataset: none, eval_dataset: neuroengage_pooled_b2r}
+    - {name: mar_pooled_b2h_avgsubj, source_weights: mar_pooled_b2h, subject_head: average, train_dataset: none, eval_dataset: marseille_pooled_b2h}
+    - {name: mar_pooled_b2r_avgsubj, source_weights: mar_pooled_b2r, subject_head: average, train_dataset: none, eval_dataset: marseille_pooled_b2r}
+    # --- LOSO big table (2026-09-15). Three pooled rows -- Marseille-only, NeuroEngage-only,
+    #     both corpora -- scored on all four corpus x condition columns, every cell LOSO and
+    #     every cell read through the trained generic row. Rows 1 and 2's own-corpus columns
+    #     are the mar_pooled_*/ne_pooled_*_avgsubj rows just above; these eight fill the rest.
+    #     Each column's eval_dataset is the one that already defines it, so the three rows are
+    #     scored on identical held-out runs fold-for-fold and every comparison is within-column.
+    - {name: mar_ne_loso_mar_hh, source_weights: mar_ne_loso, subject_head: average, train_dataset: none, eval_dataset: marseille_pooled_b2h}
+    - {name: mar_ne_loso_mar_hr, source_weights: mar_ne_loso, subject_head: average, train_dataset: none, eval_dataset: marseille_pooled_b2r}
+    - {name: mar_ne_loso_ne_hh, source_weights: mar_ne_loso, subject_head: average, train_dataset: none, eval_dataset: neuroengage_pooled_b2h}
+    - {name: mar_ne_loso_ne_hr, source_weights: mar_ne_loso, subject_head: average, train_dataset: none, eval_dataset: neuroengage_pooled_b2r}
+    #     Cross-corpus off-diagonals in the LOSO regime. The existing marpooled_/nepooled_
+    #     zeroshot rows source the LORO pooled models, which train on ~2x the runs and on every
+    #     subject of their own corpus -- not the row the LOSO table's diagonal describes.
+    - {name: mar_pooled_loso_ne_hh, source_weights: mar_pooled_b2h, subject_head: average, train_dataset: none, eval_dataset: neuroengage_pooled_b2h}
+    - {name: mar_pooled_loso_ne_hr, source_weights: mar_pooled_b2h, subject_head: average, train_dataset: none, eval_dataset: neuroengage_pooled_b2r}
+    - {name: ne_pooled_loso_mar_hh, source_weights: ne_pooled_b2h, subject_head: average, train_dataset: none, eval_dataset: marseille_pooled_b2h}
+    - {name: ne_pooled_loso_mar_hr, source_weights: ne_pooled_b2h, subject_head: average, train_dataset: none, eval_dataset: marseille_pooled_b2r}
+    - {name: mar_loso_x2h_avgsubj, source_weights: mar_loso_x2h, subject_head: average, train_dataset: none, eval_dataset: marseille_loso_x2h}
+    - {name: mar_loso_x2r_avgsubj, source_weights: mar_loso_x2r, subject_head: average, train_dataset: none, eval_dataset: marseille_loso_x2r}
+    # --- S3: progressive fine-tune, continuing from the S1/base checkpoint onto HR train folds.
+    #     cross_population is True here (train_dataset != dialog2brain_best's native "dialog2brain"),
+    #     so transfer.py's existing apply_dropout_subject_head machinery seeds the HR arm's fresh
+    #     subject rows from the base checkpoint's trained dropout row -- exactly the disjoint-
+    #     subject-population case it was built for (Sec 1). Depends on the base retrain. ---
+    - {name: s3_progressive_neuroengage_robot, source_weights: dialog2brain_best, train_dataset: neuroengage_robot, eval_dataset: neuroengage_robot}
+    - {name: s3_progressive_marseille_robot, source_weights: dialog2brain_best, train_dataset: marseille_robot, eval_dataset: marseille_robot}
+    # --- H3 cross-corpus check (EXPERIMENT_DESIGN.md Sec 4): the fully robot-trained S3
+    #     checkpoint from one corpus, evaluated zero-shot on the OTHER corpus's HR test folds.
+    #     Eval-only, no new training -- both S3 checkpoint sets already exist. train_dataset:none
+    #     puts these on the zero-shot path (same as S0/S1); native_dataset != eval_dataset here
+    #     too, so force_average=True applies (generic subject readout, same as S1). ---
+    - {name: h3_cross_ne_to_mar, source_weights: s3_neuroengage_robot, train_dataset: none, eval_dataset: marseille_robot}
+    - {name: h3_cross_mar_to_ne, source_weights: s3_marseille_robot, train_dataset: none, eval_dataset: neuroengage_robot}
+    # S2 ("HR-only, no HH prior") is NOT here: transfer.py's _architecture_for_source hardcodes
+    # source_weights=tribe_pretrained -> full_train_merged_audio, but S2 needs
+    # full_train_dual_audio_linear_fusion to be architecture-comparable with S1/S3 (Sec 3's
+    # "all four conditions use the same architecture" framing, S0 the lone documented
+    # exception). full_train_dual_audio_linear_fusion is directly pretrained-initializable from
+    # best.ckpt (same load_checkpoint_partial dual-audio copy path the base retrain itself
+    # uses), so S2 is instead a plain tribe_finetune.py run -- see tribe.manifest_conditions
+    # above. No transfer.py condition needed or added for it.

@@ -1,0 +1,477 @@
+contrast,modality,label,network_id,network,n_left,n_right,paired,mean_delta,d_z,p_holm
+deficit_human,text_without_tags,text,1,Visual central,25,25,1,-0.0016914600661918557,-0.07347006068886679,1.0
+deficit_human,text_without_tags,text,2,Visual peripheral,25,25,1,0.008089860596306515,0.3913727720345006,0.9314122731281991
+deficit_human,text_without_tags,text,3,Somatomotor A,25,25,1,0.013803142219929027,0.44692902670902535,0.5602140660840704
+deficit_human,text_without_tags,text,4,Somatomotor B,25,25,1,-0.0015524484447806029,-0.06828354735294281,1.0
+deficit_human,text_without_tags,text,5,Dorsal attention A,25,25,1,0.004667970113941161,0.2620955163744009,1.0
+deficit_human,text_without_tags,text,6,Dorsal attention B,25,25,1,0.00710928141598011,0.2601754861186564,1.0
+deficit_human,text_without_tags,text,7,Salience/VenAttn A,25,25,1,0.008840349652927309,0.3298364723984436,1.0
+deficit_human,text_without_tags,text,8,Salience/VenAttn B,25,25,1,0.006888791173740622,0.31814822915292024,1.0
+deficit_human,text_without_tags,text,9,Limbic A,25,25,1,-0.0016873213717616175,-0.14026621643417683,1.0
+deficit_human,text_without_tags,text,10,Limbic B,25,25,1,-0.00012575801576333894,-0.010524162364161573,1.0
+deficit_human,text_without_tags,text,11,Control C,25,25,1,0.0027822286016585583,0.11812335424593146,1.0
+deficit_human,text_without_tags,text,12,Control A,25,25,1,0.0011015599513421244,0.059548459175294555,1.0
+deficit_human,text_without_tags,text,13,Control B,25,25,1,0.002713538884604181,0.1400489090815751,1.0
+deficit_human,text_without_tags,text,14,Temporal parietal,25,25,1,-0.010682985621588734,-0.587574945108407,0.12221884871210963
+deficit_human,text_without_tags,text,15,Default C,25,25,1,-0.002510970864739053,-0.12218384766252617,1.0
+deficit_human,text_without_tags,text,16,Default A,25,25,1,-0.00016890399503200897,-0.007884017963309233,1.0
+deficit_human,text_without_tags,text,17,Default B,25,25,1,-0.0023704184548310543,-0.1557243116142431,1.0
+deficit_human,audio_operator,partner's voice,1,Visual central,25,25,1,0.018061971422712507,1.2210683422658588,1.6356754777352236e-05
+deficit_human,audio_operator,partner's voice,2,Visual peripheral,25,25,1,0.024102462721824782,1.218287951311336,1.6356754777352236e-05
+deficit_human,audio_operator,partner's voice,3,Somatomotor A,25,25,1,0.025728256358509838,1.2089832596706473,1.6356754777352236e-05
+deficit_human,audio_operator,partner's voice,4,Somatomotor B,25,25,1,0.029185594897692426,1.8998706599901536,2.1629490325299667e-08
+deficit_human,audio_operator,partner's voice,5,Dorsal attention A,25,25,1,0.01677723328499755,1.2991392407493163,8.162566141484547e-06
+deficit_human,audio_operator,partner's voice,6,Dorsal attention B,25,25,1,0.02143918643712033,1.3468380459946756,5.769202824600726e-06
+deficit_human,audio_operator,partner's voice,7,Salience/VenAttn A,25,25,1,0.024177538671496947,1.497439333167002,1.1985274535821043e-06
+deficit_human,audio_operator,partner's voice,8,Salience/VenAttn B,25,25,1,0.020353322888917384,1.9040778070171398,2.1629490325299667e-08
+deficit_human,audio_operator,partner's voice,9,Limbic A,25,25,1,0.019322800601349922,1.4398796691528044,2.129325218977076e-06
+deficit_human,audio_operator,partner's voice,10,Limbic B,25,25,1,0.018694782087133696,1.3390508834245842,5.769202824600726e-06
+deficit_human,audio_operator,partner's voice,11,Control C,25,25,1,0.01174241835555699,0.8970566062413152,0.0003075191883344197
+deficit_human,audio_operator,partner's voice,12,Control A,25,25,1,0.015226651532820984,1.230777641871125,1.6356754777352236e-05
+deficit_human,audio_operator,partner's voice,13,Control B,25,25,1,0.01959959540239311,1.7359968516233644,1.0844394013664936e-07
+deficit_human,audio_operator,partner's voice,14,Temporal parietal,25,25,1,0.0096630431376997,0.6095591967820005,0.005538014670118663
+deficit_human,audio_operator,partner's voice,15,Default C,25,25,1,0.014029410562471232,1.0004795376744666,0.00012395026211446441
+deficit_human,audio_operator,partner's voice,16,Default A,25,25,1,0.015540634720777831,1.6001927284697235,4.094062864252868e-07
+deficit_human,audio_operator,partner's voice,17,Default B,25,25,1,0.019994484760337827,1.6690457386109088,2.0748553246305918e-07
+deficit_human,audio_participant,own voice,1,Visual central,25,25,1,-0.0010204618481482683,-0.04636751582203035,1.0
+deficit_human,audio_participant,own voice,2,Visual peripheral,25,25,1,-0.008150238953393117,-0.33980423991069697,1.0
+deficit_human,audio_participant,own voice,3,Somatomotor A,25,25,1,-0.006390255577407091,-0.33932327418340275,1.0
+deficit_human,audio_participant,own voice,4,Somatomotor B,25,25,1,-0.015280899397901787,-0.8287507331964106,0.00622525764227037
+deficit_human,audio_participant,own voice,5,Dorsal attention A,25,25,1,-5.771924638362819e-05,-0.003626344985048916,1.0
+deficit_human,audio_participant,own voice,6,Dorsal attention B,25,25,1,-6.044895151613744e-05,-0.0033521953585162138,1.0
+deficit_human,audio_participant,own voice,7,Salience/VenAttn A,25,25,1,-0.007201562069123666,-0.3777244422187406,1.0
+deficit_human,audio_participant,own voice,8,Salience/VenAttn B,25,25,1,0.006418520837897448,0.3082064633588442,1.0
+deficit_human,audio_participant,own voice,9,Limbic A,25,25,1,0.004484262175924715,0.32914975662587587,1.0
+deficit_human,audio_participant,own voice,10,Limbic B,25,25,1,0.0020495618998861553,0.15196570091632816,1.0
+deficit_human,audio_participant,own voice,11,Control C,25,25,1,0.0031601124294764775,0.1438129542332199,1.0
+deficit_human,audio_participant,own voice,12,Control A,25,25,1,0.0015263250380391947,0.09288570664319136,1.0
+deficit_human,audio_participant,own voice,13,Control B,25,25,1,0.005335414795794588,0.41871968803080495,0.7526214401877638
+deficit_human,audio_participant,own voice,14,Temporal parietal,25,25,1,0.0045262390341316225,0.25927529758672735,1.0
+deficit_human,audio_participant,own voice,15,Default C,25,25,1,0.002882551533712623,0.1980073348881739,1.0
+deficit_human,audio_participant,own voice,16,Default A,25,25,1,0.0027067799588977827,0.19438626097439626,1.0
+deficit_human,audio_participant,own voice,17,Default B,25,25,1,0.0024370778521843666,0.1406775698043643,1.0
+deficit_human,video,partner's appearance,1,Visual central,25,25,1,0.017391971833387043,0.7900996935162099,0.0023882489014572525
+deficit_human,video,partner's appearance,2,Visual peripheral,25,25,1,0.02151328762285682,0.7387355829058762,0.0034144391158272627
+deficit_human,video,partner's appearance,3,Somatomotor A,25,25,1,0.03169238875211432,1.1239513732956086,8.739383838118508e-05
+deficit_human,video,partner's appearance,4,Somatomotor B,25,25,1,0.04189205563170478,1.7596733186084959,9.005954031009015e-08
+deficit_human,video,partner's appearance,5,Dorsal attention A,25,25,1,0.0206661303718085,1.0655056566791152,0.000127225977822769
+deficit_human,video,partner's appearance,6,Dorsal attention B,25,25,1,0.027581386726727556,1.10301594264077,0.00010216592964794315
+deficit_human,video,partner's appearance,7,Salience/VenAttn A,25,25,1,0.0278088264228773,1.2918300992871148,1.3369649898146475e-05
+deficit_human,video,partner's appearance,8,Salience/VenAttn B,25,25,1,0.021277188365555255,1.4725245541904406,1.992401743623982e-06
+deficit_human,video,partner's appearance,9,Limbic A,25,25,1,0.020910408788915064,1.3668457745231122,6.371848710122402e-06
+deficit_human,video,partner's appearance,10,Limbic B,25,25,1,0.02279671510437028,1.3205089211177299,1.0265463917380384e-05
+deficit_human,video,partner's appearance,11,Control C,25,25,1,0.015302004706411037,0.6308844686000978,0.008435938155782757
+deficit_human,video,partner's appearance,12,Control A,25,25,1,0.018339478627485778,0.9429719491074646,0.00042871455791589086
+deficit_human,video,partner's appearance,13,Control B,25,25,1,0.0225746108008381,1.2535352668248023,1.9478991727595965e-05
+deficit_human,video,partner's appearance,14,Temporal parietal,25,25,1,0.013835364230414924,0.6322460089554054,0.008435938155782757
+deficit_human,video,partner's appearance,15,Default C,25,25,1,0.01780394617771844,0.970516101378492,0.00036253240637307364
+deficit_human,video,partner's appearance,16,Default A,25,25,1,0.020289648832224304,1.0833701440096775,0.00011616539770608583
+deficit_human,video,partner's appearance,17,Default B,25,25,1,0.025751667471113203,1.827396941380625,4.7242209190182955e-08
+deficit_robot,text_without_tags,text,1,Visual central,25,25,1,0.004894295087940509,0.22489340628272078,1.0
+deficit_robot,text_without_tags,text,2,Visual peripheral,25,25,1,0.012032561104884168,0.5868456339194743,0.11602364174804299
+deficit_robot,text_without_tags,text,3,Somatomotor A,25,25,1,0.0037394946640092073,0.16522342514270194,1.0
+deficit_robot,text_without_tags,text,4,Somatomotor B,25,25,1,0.022544148194210262,1.1186485770940555,0.00015873142122471262
+deficit_robot,text_without_tags,text,5,Dorsal attention A,25,25,1,0.005770581697901519,0.3165706140657882,1.0
+deficit_robot,text_without_tags,text,6,Dorsal attention B,25,25,1,0.005072752628369584,0.21949424570422568,1.0
+deficit_robot,text_without_tags,text,7,Salience/VenAttn A,25,25,1,0.0066193351000044965,0.30074034772773184,1.0
+deficit_robot,text_without_tags,text,8,Salience/VenAttn B,25,25,1,0.004336072980640041,0.18542008701771506,1.0
+deficit_robot,text_without_tags,text,9,Limbic A,25,25,1,0.004299752879878041,0.3703127595359608,1.0
+deficit_robot,text_without_tags,text,10,Limbic B,25,25,1,0.004182896448559262,0.3114726529514175,1.0
+deficit_robot,text_without_tags,text,11,Control C,25,25,1,0.000982704611372475,0.048590831387696855,1.0
+deficit_robot,text_without_tags,text,12,Control A,25,25,1,0.0070031558246811156,0.3111040166239743,1.0
+deficit_robot,text_without_tags,text,13,Control B,25,25,1,0.007725926435239536,0.4242804298137991,0.6661482818118214
+deficit_robot,text_without_tags,text,14,Temporal parietal,25,25,1,0.006698845382612565,0.3519594216419039,1.0
+deficit_robot,text_without_tags,text,15,Default C,25,25,1,0.0058640294994663925,0.3518636201973716,1.0
+deficit_robot,text_without_tags,text,16,Default A,25,25,1,0.0007991602040752186,0.053610870074679844,1.0
+deficit_robot,text_without_tags,text,17,Default B,25,25,1,0.0039036359909477318,0.3114556393399189,1.0
+deficit_robot,audio_operator,partner's voice,1,Visual central,25,25,1,-0.0017070711468906439,-0.1576891151295681,1.0
+deficit_robot,audio_operator,partner's voice,2,Visual peripheral,25,25,1,-0.0011352288009521337,-0.08455202708466329,1.0
+deficit_robot,audio_operator,partner's voice,3,Somatomotor A,25,25,1,-0.007221574273483047,-0.5606756989876591,0.15762488847156814
+deficit_robot,audio_operator,partner's voice,4,Somatomotor B,25,25,1,-0.0036863621757002914,-0.41208682759739057,0.5815465091352172
+deficit_robot,audio_operator,partner's voice,5,Dorsal attention A,25,25,1,-0.004184387321737729,-0.4449301982820426,0.5006907514503358
+deficit_robot,audio_operator,partner's voice,6,Dorsal attention B,25,25,1,-0.005313057812451202,-0.4392136870636253,0.5006907514503358
+deficit_robot,audio_operator,partner's voice,7,Salience/VenAttn A,25,25,1,-0.004365319501184395,-0.33469500590381956,0.9649788741947861
+deficit_robot,audio_operator,partner's voice,8,Salience/VenAttn B,25,25,1,-0.002870395805089794,-0.20463574538575804,1.0
+deficit_robot,audio_operator,partner's voice,9,Limbic A,25,25,1,-0.004075418276996509,-0.5728714602040526,0.1452745411010244
+deficit_robot,audio_operator,partner's voice,10,Limbic B,25,25,1,-0.004148993087205844,-0.39042074327641835,0.6268736861892383
+deficit_robot,audio_operator,partner's voice,11,Control C,25,25,1,-0.0008841684562280051,-0.07709708134164232,1.0
+deficit_robot,audio_operator,partner's voice,12,Control A,25,25,1,-0.00232132801970788,-0.20546785671915757,1.0
+deficit_robot,audio_operator,partner's voice,13,Control B,25,25,1,-0.002780920791639807,-0.24027358555223577,1.0
+deficit_robot,audio_operator,partner's voice,14,Temporal parietal,25,25,1,-0.007225074016617467,-0.41582403404805146,0.5815465091352172
+deficit_robot,audio_operator,partner's voice,15,Default C,25,25,1,-0.002559589592783744,-0.2704914953135729,1.0
+deficit_robot,audio_operator,partner's voice,16,Default A,25,25,1,-0.001810450121077417,-0.18731409560328474,1.0
+deficit_robot,audio_operator,partner's voice,17,Default B,25,25,1,-0.0055302789991722,-0.544233819828829,0.17870024955046165
+deficit_robot,audio_participant,own voice,1,Visual central,25,25,1,-0.020639916460892516,-0.8069916998426377,0.0016832175484158677
+deficit_robot,audio_participant,own voice,2,Visual peripheral,25,25,1,-0.017159634802272037,-0.8169186394385988,0.0016832175484158677
+deficit_robot,audio_participant,own voice,3,Somatomotor A,25,25,1,-0.0254831710609652,-1.4589799131356154,2.017952109681542e-06
+deficit_robot,audio_participant,own voice,4,Somatomotor B,25,25,1,-0.02384523095179717,-2.0140579954778777,7.286692261541578e-09
+deficit_robot,audio_participant,own voice,5,Dorsal attention A,25,25,1,-0.021929698807286714,-1.3065064313640042,8.405086187088873e-06
+deficit_robot,audio_participant,own voice,6,Dorsal attention B,25,25,1,-0.024146853641964002,-1.63960901019736,3.062417904001571e-07
+deficit_robot,audio_participant,own voice,7,Salience/VenAttn A,25,25,1,-0.019246144303716895,-1.3656876142743293,4.614066079888772e-06
+deficit_robot,audio_participant,own voice,8,Salience/VenAttn B,25,25,1,-0.017020559536022998,-0.9588067688952938,0.0004206690613958738
+deficit_robot,audio_participant,own voice,9,Limbic A,25,25,1,-0.02148563876086375,-1.6636188320671745,2.5149671495814746e-07
+deficit_robot,audio_participant,own voice,10,Limbic B,25,25,1,-0.024498437298102672,-1.543152531458711,8.331417093650774e-07
+deficit_robot,audio_participant,own voice,11,Control C,25,25,1,-0.016354231821396135,-0.7967448958207388,0.0016832175484158677
+deficit_robot,audio_participant,own voice,12,Control A,25,25,1,-0.018053849243414424,-1.1255766150087878,6.851245434034426e-05
+deficit_robot,audio_participant,own voice,13,Control B,25,25,1,-0.020949396532022452,-1.457863951044411,2.017952109681542e-06
+deficit_robot,audio_participant,own voice,14,Temporal parietal,25,25,1,-0.013892354311005148,-0.8353860730954561,0.0016832175484158677
+deficit_robot,audio_participant,own voice,15,Default C,25,25,1,-0.02019428960223438,-0.8322579753632086,0.0016832175484158677
+deficit_robot,audio_participant,own voice,16,Default A,25,25,1,-0.020771914451472435,-1.124650269476647,6.851245434034426e-05
+deficit_robot,audio_participant,own voice,17,Default B,25,25,1,-0.021880136695980733,-1.426402600840153,2.4900213510891065e-06
+deficit_robot,video,partner's appearance,1,Visual central,25,25,1,0.011656770521807969,0.6031408219535801,0.0896740803667121
+deficit_robot,video,partner's appearance,2,Visual peripheral,25,25,1,0.00790504525073603,0.4274391513927713,0.3271476654117836
+deficit_robot,video,partner's appearance,3,Somatomotor A,25,25,1,0.009775732411692177,0.39277548683699004,0.35335656981033314
+deficit_robot,video,partner's appearance,4,Somatomotor B,25,25,1,0.010614944968044987,0.6413355577459375,0.060465259717306485
+deficit_robot,video,partner's appearance,5,Dorsal attention A,25,25,1,0.010267409041883002,0.566409882301223,0.11058656958556534
+deficit_robot,video,partner's appearance,6,Dorsal attention B,25,25,1,0.013579454890212147,0.5866764322393742,0.10005853840356711
+deficit_robot,video,partner's appearance,7,Salience/VenAttn A,25,25,1,0.012232408975533703,0.5539848431845773,0.11710804996332637
+deficit_robot,video,partner's appearance,8,Salience/VenAttn B,25,25,1,0.009387085713646595,0.39665313688574083,0.35335656981033314
+deficit_robot,video,partner's appearance,9,Limbic A,25,25,1,-0.0009870563988440305,-0.09057113426578099,1.0
+deficit_robot,video,partner's appearance,10,Limbic B,25,25,1,-0.0006875318614038258,-0.04966734132574092,1.0
+deficit_robot,video,partner's appearance,11,Control C,25,25,1,0.010055201025195144,0.4321993916439958,0.3271476654117836
+deficit_robot,video,partner's appearance,12,Control A,25,25,1,0.010840051194590885,0.4878128361321898,0.2024496414921795
+deficit_robot,video,partner's appearance,13,Control B,25,25,1,0.006114868949661239,0.2860227216726241,0.4967250102207378
+deficit_robot,video,partner's appearance,14,Temporal parietal,25,25,1,0.01094832331526379,0.5880749669699804,0.10005853840356711
+deficit_robot,video,partner's appearance,15,Default C,25,25,1,0.01292411049419756,0.7076357779007795,0.028494666790445697
+deficit_robot,video,partner's appearance,16,Default A,25,25,1,0.009479455928590778,0.5526464405833079,0.11710804996332637
+deficit_robot,video,partner's appearance,17,Default B,25,25,1,0.0037807373889949423,0.3246850672482828,0.4702478763215838
+interaction,text_without_tags,text,1,Visual central,25,25,1,0.001601417510874327,0.11918554679273255,1.0
+interaction,text_without_tags,text,2,Visual peripheral,25,25,1,0.010061210850595342,0.6985187794574146,0.030151267018779977
+interaction,text_without_tags,text,3,Somatomotor A,25,25,1,0.008771318441969118,0.45689903303200735,0.40049214582407605
+interaction,text_without_tags,text,4,Somatomotor B,25,25,1,0.010495849874714828,0.703073940738312,0.030151267018779977
+interaction,text_without_tags,text,5,Dorsal attention A,25,25,1,0.005219275905921339,0.48577053251832053,0.34508920640309926
+interaction,text_without_tags,text,6,Dorsal attention B,25,25,1,0.006091017022174847,0.3928899218280106,0.6399473586676343
+interaction,text_without_tags,text,7,Salience/VenAttn A,25,25,1,0.007729842376465901,0.47725094091722037,0.3536086176102834
+interaction,text_without_tags,text,8,Salience/VenAttn B,25,25,1,0.005612432077190333,0.3978681984217616,0.6399473586676343
+interaction,text_without_tags,text,9,Limbic A,25,25,1,0.001306215754058211,0.19172614294089513,1.0
+interaction,text_without_tags,text,10,Limbic B,25,25,1,0.002028569216397961,0.3440873800014557,0.8840098186066918
+interaction,text_without_tags,text,11,Control C,25,25,1,0.0018824666065155166,0.14631229314771727,1.0
+interaction,text_without_tags,text,12,Control A,25,25,1,0.0040523578880116195,0.32338881793794105,0.9516820871921369
+interaction,text_without_tags,text,13,Control B,25,25,1,0.00521973265992186,0.45891375600183393,0.40049214582407605
+interaction,text_without_tags,text,14,Temporal parietal,25,25,1,-0.0019920701194880842,-0.13279362694381452,1.0
+interaction,text_without_tags,text,15,Default C,25,25,1,0.0016765293173636694,0.15294803475669322,1.0
+interaction,text_without_tags,text,16,Default A,25,25,1,0.0003151281045216045,0.0263617057386269,1.0
+interaction,text_without_tags,text,17,Default B,25,25,1,0.0007666087680583389,0.0683191176425443,1.0
+interaction,audio_operator,partner's voice,1,Visual central,25,25,1,0.00817745013791093,0.9490109363906112,0.0007146585166847754
+interaction,audio_operator,partner's voice,2,Visual peripheral,25,25,1,0.011483616960436325,0.9888892282847092,0.0005742697358652154
+interaction,audio_operator,partner's voice,3,Somatomotor A,25,25,1,0.009253341042513396,0.779355147386239,0.004101986235858636
+interaction,audio_operator,partner's voice,4,Somatomotor B,25,25,1,0.01274961636099607,1.6168406661769332,4.4553448833557753e-07
+interaction,audio_operator,partner's voice,5,Dorsal attention A,25,25,1,0.006296422981629908,0.7450996343411714,0.005255431461172475
+interaction,audio_operator,partner's voice,6,Dorsal attention B,25,25,1,0.008063064312334561,0.8525882182934932,0.0018943099061884696
+interaction,audio_operator,partner's voice,7,Salience/VenAttn A,25,25,1,0.009906109585156277,0.9648038180364722,0.0006496835829734739
+interaction,audio_operator,partner's voice,8,Salience/VenAttn B,25,25,1,0.008741463541913795,1.0394410645087895,0.0004038738780521182
+interaction,audio_operator,partner's voice,9,Limbic A,25,25,1,0.007623691162176705,0.9777508739239208,0.0006063174059215712
+interaction,audio_operator,partner's voice,10,Limbic B,25,25,1,0.0072728944999639255,1.0253276818458033,0.00045252139455333906
+interaction,audio_operator,partner's voice,11,Control C,25,25,1,0.005429124949664493,0.6020470605309376,0.012113127153511566
+interaction,audio_operator,partner's voice,12,Control A,25,25,1,0.006452661756556553,0.7074233628483022,0.006722303690583067
+interaction,audio_operator,partner's voice,13,Control B,25,25,1,0.008409337305376652,1.0230139076188756,0.00045252139455333906
+interaction,audio_operator,partner's voice,14,Temporal parietal,25,25,1,0.001218984560541118,0.10520285577560134,0.6037055376956213
+interaction,audio_operator,partner's voice,15,Default C,25,25,1,0.005734910484843745,0.6917480406705138,0.006722303690583067
+interaction,audio_operator,partner's voice,16,Default A,25,25,1,0.006865092299850207,0.9357540045504181,0.000751879917919606
+interaction,audio_operator,partner's voice,17,Default B,25,25,1,0.007232102880582814,0.9972633048998791,0.0005594612465798773
+interaction,audio_participant,own voice,1,Visual central,25,25,1,-0.010830189154520392,-0.7437812881356485,0.006411400200483792
+interaction,audio_participant,own voice,2,Visual peripheral,25,25,1,-0.012654936877832576,-0.8278556587104745,0.0029629580671496907
+interaction,audio_participant,own voice,3,Somatomotor A,25,25,1,-0.01593671331918614,-1.1412659826296618,9.862103327632334e-05
+interaction,audio_participant,own voice,4,Somatomotor B,25,25,1,-0.01956306517484948,-2.1814131255083598,1.4933653162143622e-09
+interaction,audio_participant,own voice,5,Dorsal attention A,25,25,1,-0.010993709026835174,-0.9931875548841848,0.000543807725956077
+interaction,audio_participant,own voice,6,Dorsal attention B,25,25,1,-0.01210365129674007,-1.0305009879982179,0.0003673653046728058
+interaction,audio_participant,own voice,7,Salience/VenAttn A,25,25,1,-0.013223853186420283,-1.151846750568547,9.265115255863758e-05
+interaction,audio_participant,own voice,8,Salience/VenAttn B,25,25,1,-0.0053010193490627714,-0.43557712444367097,0.11841417159814044
+interaction,audio_participant,own voice,9,Limbic A,25,25,1,-0.00850068829246952,-0.8999273015987367,0.0014824583322265979
+interaction,audio_participant,own voice,10,Limbic B,25,25,1,-0.011224437699108256,-1.1937716902262985,5.885852021809876e-05
+interaction,audio_participant,own voice,11,Control C,25,25,1,-0.0065970596959598286,-0.39498665227043184,0.1197740674366484
+interaction,audio_participant,own voice,12,Control A,25,25,1,-0.008263762102687615,-0.7175903994495005,0.00740663194912598
+interaction,audio_participant,own voice,13,Control B,25,25,1,-0.007806990868113932,-0.8888290730227025,0.0015365111185124051
+interaction,audio_participant,own voice,14,Temporal parietal,25,25,1,-0.004683057638436765,-0.388248093187004,0.1197740674366484
+interaction,audio_participant,own voice,15,Default C,25,25,1,-0.008655869034260879,-0.5913640534248402,0.027498476556354564
+interaction,audio_participant,own voice,16,Default A,25,25,1,-0.009032567246287327,-0.7597985220375666,0.006119756839849336
+interaction,audio_participant,own voice,17,Default B,25,25,1,-0.009721529421898184,-0.9782967711974532,0.0006021310571479533
+interaction,video,partner's appearance,1,Visual central,25,25,1,0.014524371177597502,1.0120688098556891,0.00014270717490028973
+interaction,video,partner's appearance,2,Visual peripheral,25,25,1,0.014709166436796426,0.8480972271518786,0.0008594880566466167
+interaction,video,partner's appearance,3,Somatomotor A,25,25,1,0.02073406058190325,1.3231720603152606,6.884116377292616e-06
+interaction,video,partner's appearance,4,Somatomotor B,25,25,1,0.026253500299874884,2.1797119845548476,1.4388223615204373e-09
+interaction,video,partner's appearance,5,Dorsal attention A,25,25,1,0.01546676970684575,1.3033350973140523,6.884116377292616e-06
+interaction,video,partner's appearance,6,Dorsal attention B,25,25,1,0.02058042080846985,1.3831550456065316,4.185256490960329e-06
+interaction,video,partner's appearance,7,Salience/VenAttn A,25,25,1,0.020020617699205493,1.483024471293146,1.6486359863710166e-06
+interaction,video,partner's appearance,8,Salience/VenAttn B,25,25,1,0.015332137039600926,1.3894306231479208,4.185256490960329e-06
+interaction,video,partner's appearance,9,Limbic A,25,25,1,0.009961676195035516,1.1685341012889203,3.0137644646686502e-05
+interaction,video,partner's appearance,10,Limbic B,25,25,1,0.011054591621483225,1.399718719792676,4.018427984115018e-06
+interaction,video,partner's appearance,11,Control C,25,25,1,0.01267860286580309,0.7780489599953044,0.0008594880566466167
+interaction,video,partner's appearance,12,Control A,25,25,1,0.01458976491103833,1.3645990345750725,4.673848062265567e-06
+interaction,video,partner's appearance,13,Control B,25,25,1,0.014344739875249675,1.5315235524441844,1.0176632119278658e-06
+interaction,video,partner's appearance,14,Temporal parietal,25,25,1,0.012391843772839356,0.8394118931901486,0.0008594880566466167
+interaction,video,partner's appearance,15,Default C,25,25,1,0.015364028335958003,1.042939341925564,0.00012076026112326802
+interaction,video,partner's appearance,16,Default A,25,25,1,0.014884552380407545,1.3157609608708603,6.884116377292616e-06
+interaction,video,partner's appearance,17,Default B,25,25,1,0.014766202430054077,2.1854488884214547,1.4388223615204373e-09
+main_training,text_without_tags,text,1,Visual central,25,25,1,-0.003292877577066182,-0.18370770775856587,1.0
+main_training,text_without_tags,text,2,Visual peripheral,25,25,1,-0.0019713502542888263,-0.1340179661456496,1.0
+main_training,text_without_tags,text,3,Somatomotor A,25,25,1,0.0050318237779599095,0.26355646101580327,1.0
+main_training,text_without_tags,text,4,Somatomotor B,25,25,1,-0.012048298319495429,-0.7798961959337098,0.010864337355276556
+main_training,text_without_tags,text,5,Dorsal attention A,25,25,1,-0.0005513057919801798,-0.03810741503760667,1.0
+main_training,text_without_tags,text,6,Dorsal attention B,25,25,1,0.0010182643938052656,0.050910596134242266,1.0
+main_training,text_without_tags,text,7,Salience/VenAttn A,25,25,1,0.0011105072764614047,0.06030801519648416,1.0
+main_training,text_without_tags,text,8,Salience/VenAttn B,25,25,1,0.0012763590965502902,0.07262517682953956,1.0
+main_training,text_without_tags,text,9,Limbic A,25,25,1,-0.0029935371258198286,-0.3098381514174624,1.0
+main_training,text_without_tags,text,10,Limbic B,25,25,1,-0.0021543272321613,-0.19130698299325513,1.0
+main_training,text_without_tags,text,11,Control C,25,25,1,0.0008997619951430419,0.05058706886510347,1.0
+main_training,text_without_tags,text,12,Control A,25,25,1,-0.0029507979366694952,-0.18043758535365492,1.0
+main_training,text_without_tags,text,13,Control B,25,25,1,-0.002506193775317677,-0.1674034319305255,1.0
+main_training,text_without_tags,text,14,Temporal parietal,25,25,1,-0.00869091550210065,-0.7888669173608479,0.010309143223636288
+main_training,text_without_tags,text,15,Default C,25,25,1,-0.004187500182102722,-0.27618432199338366,1.0
+main_training,text_without_tags,text,16,Default A,25,25,1,-0.0004840320995536131,-0.034425501508959365,1.0
+main_training,text_without_tags,text,17,Default B,25,25,1,-0.0031370272228893933,-0.379066191012501,1.0
+main_training,audio_operator,partner's voice,1,Visual central,25,25,1,0.009884521284801571,1.0208823516549417,0.000147741573674393
+main_training,audio_operator,partner's voice,2,Visual peripheral,25,25,1,0.012618845761388458,1.0269699630525955,0.000147741573674393
+main_training,audio_operator,partner's voice,3,Somatomotor A,25,25,1,0.01647491531599644,1.269491280510385,1.3997661763823222e-05
+main_training,audio_operator,partner's voice,4,Somatomotor B,25,25,1,0.016435978536696358,1.6790272132882487,2.2616326562275312e-07
+main_training,audio_operator,partner's voice,5,Dorsal attention A,25,25,1,0.010480810303367638,1.3980584761136479,4.097386873048913e-06
+main_training,audio_operator,partner's voice,6,Dorsal attention B,25,25,1,0.013376122124785762,1.2729254906318117,1.3997661763823222e-05
+main_training,audio_operator,partner's voice,7,Salience/VenAttn A,25,25,1,0.01427142908634067,1.3608519027956005,5.3743273170110905e-06
+main_training,audio_operator,partner's voice,8,Salience/VenAttn B,25,25,1,0.01161185934700359,1.2610940247946585,1.3997661763823222e-05
+main_training,audio_operator,partner's voice,9,Limbic A,25,25,1,0.011699109439173213,1.5839520568108916,6.033154703998783e-07
+main_training,audio_operator,partner's voice,10,Limbic B,25,25,1,0.011421887587169771,1.1221135552054207,5.3652183890589924e-05
+main_training,audio_operator,partner's voice,11,Control C,25,25,1,0.006313293405892499,0.7539725652838898,0.001881067100445218
+main_training,audio_operator,partner's voice,12,Control A,25,25,1,0.00877398977626443,1.1606327447670959,3.877409809813617e-05
+main_training,audio_operator,partner's voice,13,Control B,25,25,1,0.011190258097016459,1.4082679036277699,3.9154772225624136e-06
+main_training,audio_operator,partner's voice,14,Temporal parietal,25,25,1,0.008444058577158582,0.7077542047235318,0.001881067100445218
+main_training,audio_operator,partner's voice,15,Default C,25,25,1,0.00829450007762749,0.9618934256069765,0.00020224571746408823
+main_training,audio_operator,partner's voice,16,Default A,25,25,1,0.008675542420927624,1.3709559420750064,5.202717072134725e-06
+main_training,audio_operator,partner's voice,17,Default B,25,25,1,0.012762381879755013,1.5168240422173134,1.2018040123071801e-06
+main_training,audio_participant,own voice,1,Visual central,25,25,1,0.009809727306372126,0.5190174687706374,0.06351891891474239
+main_training,audio_participant,own voice,2,Visual peripheral,25,25,1,0.004504697924439461,0.2718511707892953,0.20620401929415985
+main_training,audio_participant,own voice,3,Somatomotor A,25,25,1,0.009546457741779054,0.822018924043066,0.003190394191830637
+main_training,audio_participant,own voice,4,Somatomotor B,25,25,1,0.00428216577694769,0.33890787875467226,0.20620401929415985
+main_training,audio_participant,own voice,5,Dorsal attention A,25,25,1,0.010935989780451546,0.9081456468446079,0.0014688227190781584
+main_training,audio_participant,own voice,6,Dorsal attention B,25,25,1,0.012043202345223934,1.0439686011981404,0.00032923989125160783
+main_training,audio_participant,own voice,7,Salience/VenAttn A,25,25,1,0.006022291117296615,0.4929563003449511,0.06375693241039497
+main_training,audio_participant,own voice,8,Salience/VenAttn B,25,25,1,0.011719540186960222,0.7790544549355091,0.004803809174325259
+main_training,audio_participant,own voice,9,Limbic A,25,25,1,0.01298495046839423,1.392326044005807,5.730864076024723e-06
+main_training,audio_participant,own voice,10,Limbic B,25,25,1,0.013273999598994415,1.1707105413933951,7.334284862798766e-05
+main_training,audio_participant,own voice,11,Control C,25,25,1,0.009757172125436307,0.7415417967151126,0.005494588453902473
+main_training,audio_participant,own voice,12,Control A,25,25,1,0.009790087140726812,0.8552749577129082,0.0026153721692515576
+main_training,audio_participant,own voice,13,Control B,25,25,1,0.013142405663908523,1.2688636513995102,2.3524979886377023e-05
+main_training,audio_participant,own voice,14,Temporal parietal,25,25,1,0.00920929667256839,0.7643639176734394,0.004953259682391573
+main_training,audio_participant,own voice,15,Default C,25,25,1,0.011538420567973502,0.8458075647969148,0.002654510913494684
+main_training,audio_participant,own voice,16,Default A,25,25,1,0.011739347205185111,1.0450511453947007,0.00032923989125160783
+main_training,audio_participant,own voice,17,Default B,25,25,1,0.012158607274082548,0.9353925970887909,0.0011330153608219862
+main_training,video,partner's appearance,1,Visual central,25,25,1,0.0028676006557895356,0.19199494598179326,1.0
+main_training,video,partner's appearance,2,Visual peripheral,25,25,1,0.006804121186060396,0.39665762804260823,0.5889010188284831
+main_training,video,partner's appearance,3,Somatomotor A,25,25,1,0.01095832817021107,0.5099802085989174,0.2285415761030182
+main_training,video,partner's appearance,4,Somatomotor B,25,25,1,0.0156385553318299,0.942554700912132,0.0012929848704053735
+main_training,video,partner's appearance,5,Dorsal attention A,25,25,1,0.005199360664962748,0.35746080279758435,0.6166927395544226
+main_training,video,partner's appearance,6,Dorsal attention B,25,25,1,0.007000965918257705,0.369435377841561,0.6166927395544226
+main_training,video,partner's appearance,7,Salience/VenAttn A,25,25,1,0.007788208723671796,0.4548110906114107,0.3541137746930835
+main_training,video,partner's appearance,8,Salience/VenAttn B,25,25,1,0.00594505132595433,0.36682526049074093,0.6166927395544226
+main_training,video,partner's appearance,9,Limbic A,25,25,1,0.010948732593879544,1.075012735539478,0.00027416642860938567
+main_training,video,partner's appearance,10,Limbic B,25,25,1,0.011742123482887052,0.8693046649185621,0.0030636575398303376
+main_training,video,partner's appearance,11,Control C,25,25,1,0.0026234018406079483,0.1516534066661138,1.0
+main_training,video,partner's appearance,12,Control A,25,25,1,0.003749713716447446,0.2090555127591627,1.0
+main_training,video,partner's appearance,13,Control B,25,25,1,0.00822987092558843,0.47282517119118456,0.3180717096964015
+main_training,video,partner's appearance,14,Temporal parietal,25,25,1,0.0014435204575755673,0.1034261124280732,1.0
+main_training,video,partner's appearance,15,Default C,25,25,1,0.0024399178417604406,0.22458115837044365,1.0
+main_training,video,partner's appearance,16,Default A,25,25,1,0.005405096451816762,0.3875529908831248,0.5889010188284831
+main_training,video,partner's appearance,17,Default B,25,25,1,0.010985465041059133,0.9968857201489412,0.0006918707594436105
+ne_cond_matched,text_without_tags,text,1,Visual central,26,19,0,0.0017449627613612892,0.11398322040691838,1.0
+ne_cond_matched,text_without_tags,text,2,Visual peripheral,26,19,0,0.012602889141488716,0.8425560079826061,0.13275684609122473
+ne_cond_matched,text_without_tags,text,3,Somatomotor A,26,19,0,-0.0032692317933218223,-0.22896349902979676,1.0
+ne_cond_matched,text_without_tags,text,4,Somatomotor B,26,19,0,-0.005544947979705509,-0.43675893663817755,1.0
+ne_cond_matched,text_without_tags,text,5,Dorsal attention A,26,19,0,-0.0006744999339904738,-0.0583535506325891,1.0
+ne_cond_matched,text_without_tags,text,6,Dorsal attention B,26,19,0,-0.0043775664931601545,-0.4001637751592054,1.0
+ne_cond_matched,text_without_tags,text,7,Salience/VenAttn A,26,19,0,-0.002336342545770538,-0.17879859304101678,1.0
+ne_cond_matched,text_without_tags,text,8,Salience/VenAttn B,26,19,0,-0.003652439219426429,-0.2737901395615186,1.0
+ne_cond_matched,text_without_tags,text,9,Limbic A,26,19,0,-0.0031907014305369574,-0.36901653310846444,1.0
+ne_cond_matched,text_without_tags,text,10,Limbic B,26,19,0,-0.0059960637235636615,-0.7212217336309829,0.41196260943192214
+ne_cond_matched,text_without_tags,text,11,Control C,26,19,0,0.0015697879043596735,0.0907615044264651,1.0
+ne_cond_matched,text_without_tags,text,12,Control A,26,19,0,0.000391140488896987,0.0315957757955881,1.0
+ne_cond_matched,text_without_tags,text,13,Control B,26,19,0,0.0018229112233254796,0.15703017537784103,1.0
+ne_cond_matched,text_without_tags,text,14,Temporal parietal,26,19,0,0.00464243796509279,0.32825280804422385,1.0
+ne_cond_matched,text_without_tags,text,15,Default C,26,19,0,0.0009162929546721495,0.0868752669799659,1.0
+ne_cond_matched,text_without_tags,text,16,Default A,26,19,0,-0.0008800750627557981,-0.07632079682610149,1.0
+ne_cond_matched,text_without_tags,text,17,Default B,26,19,0,0.001124919713284215,0.10265291007890066,1.0
+ne_cond_matched,audio_operator,partner's voice,1,Visual central,26,19,0,0.004206363879715666,0.14322775773905336,1.0
+ne_cond_matched,audio_operator,partner's voice,2,Visual peripheral,26,19,0,0.007264116617291622,0.247751902466759,1.0
+ne_cond_matched,audio_operator,partner's voice,3,Somatomotor A,26,19,0,0.010647194058470796,0.41939916367368885,1.0
+ne_cond_matched,audio_operator,partner's voice,4,Somatomotor B,26,19,0,0.004283663223772272,0.1869535422155367,1.0
+ne_cond_matched,audio_operator,partner's voice,5,Dorsal attention A,26,19,0,0.0041729736288574765,0.1620229214476294,1.0
+ne_cond_matched,audio_operator,partner's voice,6,Dorsal attention B,26,19,0,0.006690855623589773,0.2688477343702069,1.0
+ne_cond_matched,audio_operator,partner's voice,7,Salience/VenAttn A,26,19,0,0.008228866118129945,0.33215081633043486,1.0
+ne_cond_matched,audio_operator,partner's voice,8,Salience/VenAttn B,26,19,0,0.008570542874957301,0.3981283022967356,1.0
+ne_cond_matched,audio_operator,partner's voice,9,Limbic A,26,19,0,0.0010784688438460685,0.06099363166684457,1.0
+ne_cond_matched,audio_operator,partner's voice,10,Limbic B,26,19,0,0.0034858480459776936,0.2121935454589144,1.0
+ne_cond_matched,audio_operator,partner's voice,11,Control C,26,19,0,-0.001661516086147695,-0.06128809372492017,1.0
+ne_cond_matched,audio_operator,partner's voice,12,Control A,26,19,0,0.0028365606165735094,0.12580482062899392,1.0
+ne_cond_matched,audio_operator,partner's voice,13,Control B,26,19,0,0.00353453619252167,0.15611064802281918,1.0
+ne_cond_matched,audio_operator,partner's voice,14,Temporal parietal,26,19,0,-0.0037744717615857265,-0.16038005122406557,1.0
+ne_cond_matched,audio_operator,partner's voice,15,Default C,26,19,0,0.0020953568724032326,0.08707802399763002,1.0
+ne_cond_matched,audio_operator,partner's voice,16,Default A,26,19,0,0.001554186715052655,0.0651427426396782,1.0
+ne_cond_matched,audio_operator,partner's voice,17,Default B,26,19,0,0.001358157450310614,0.05796749940203439,1.0
+ne_cond_matched,audio_participant,own voice,1,Visual central,26,19,0,-0.00692424884000413,-0.210878270074694,1.0
+ne_cond_matched,audio_participant,own voice,2,Visual peripheral,26,19,0,-0.005801449261493841,-0.1836264707325102,1.0
+ne_cond_matched,audio_participant,own voice,3,Somatomotor A,26,19,0,0.005675982577208763,0.20081297609698123,1.0
+ne_cond_matched,audio_participant,own voice,4,Somatomotor B,26,19,0,-0.003159430925358503,-0.12861284813919255,1.0
+ne_cond_matched,audio_participant,own voice,5,Dorsal attention A,26,19,0,-0.004230961915151182,-0.1493930916652945,1.0
+ne_cond_matched,audio_participant,own voice,6,Dorsal attention B,26,19,0,0.00023342660146263156,0.008899083761828368,1.0
+ne_cond_matched,audio_participant,own voice,7,Salience/VenAttn A,26,19,0,0.00035564687399115835,0.013309326516799393,1.0
+ne_cond_matched,audio_participant,own voice,8,Salience/VenAttn B,26,19,0,-0.0017717425234918538,-0.07232011896463997,1.0
+ne_cond_matched,audio_participant,own voice,9,Limbic A,26,19,0,-0.004103037949523311,-0.20572360632520936,1.0
+ne_cond_matched,audio_participant,own voice,10,Limbic B,26,19,0,0.0017907714921615372,0.10143793929430775,1.0
+ne_cond_matched,audio_participant,own voice,11,Control C,26,19,0,-0.008397405760980775,-0.29188249779309927,1.0
+ne_cond_matched,audio_participant,own voice,12,Control A,26,19,0,-0.00590020976858302,-0.24134086960451773,1.0
+ne_cond_matched,audio_participant,own voice,13,Control B,26,19,0,-0.006178866487192521,-0.2510191957743081,1.0
+ne_cond_matched,audio_participant,own voice,14,Temporal parietal,26,19,0,-0.011140097111050212,-0.425324642979217,1.0
+ne_cond_matched,audio_participant,own voice,15,Default C,26,19,0,-0.0037372031743707207,-0.14437555097292068,1.0
+ne_cond_matched,audio_participant,own voice,16,Default A,26,19,0,-0.004235138592285248,-0.16389773153636783,1.0
+ne_cond_matched,audio_participant,own voice,17,Default B,26,19,0,-0.003962177825826967,-0.1546717170131251,1.0
+ne_cond_matched,video,partner's appearance,1,Visual central,26,19,0,0.007682612944589724,0.3384408761219034,1.0
+ne_cond_matched,video,partner's appearance,2,Visual peripheral,26,19,0,0.012876711162895738,0.5247195624005332,1.0
+ne_cond_matched,video,partner's appearance,3,Somatomotor A,26,19,0,0.0069407267865058755,0.3582778627247928,1.0
+ne_cond_matched,video,partner's appearance,4,Somatomotor B,26,19,0,0.010182684435311402,0.6042602557369966,0.8637723903181252
+ne_cond_matched,video,partner's appearance,5,Dorsal attention A,26,19,0,0.0064075494560359506,0.34018289763685516,1.0
+ne_cond_matched,video,partner's appearance,6,Dorsal attention B,26,19,0,0.0042536446891040455,0.23796789726355963,1.0
+ne_cond_matched,video,partner's appearance,7,Salience/VenAttn A,26,19,0,0.010048637598735415,0.5439275565132141,1.0
+ne_cond_matched,video,partner's appearance,8,Salience/VenAttn B,26,19,0,0.0073409932187015955,0.4211171832660981,1.0
+ne_cond_matched,video,partner's appearance,9,Limbic A,26,19,0,0.005884222045446426,0.43036484079973614,1.0
+ne_cond_matched,video,partner's appearance,10,Limbic B,26,19,0,0.003377898199254596,0.3040641167219881,1.0
+ne_cond_matched,video,partner's appearance,11,Control C,26,19,0,0.0011844237383611053,0.060285925733079886,1.0
+ne_cond_matched,video,partner's appearance,12,Control A,26,19,0,0.0011367145796420466,0.06038652075969393,1.0
+ne_cond_matched,video,partner's appearance,13,Control B,26,19,0,0.0018976866102358922,0.11093927021219255,1.0
+ne_cond_matched,video,partner's appearance,14,Temporal parietal,26,19,0,0.004058867933931128,0.22246728308457048,1.0
+ne_cond_matched,video,partner's appearance,15,Default C,26,19,0,0.0051794591306254766,0.2614408880632595,1.0
+ne_cond_matched,video,partner's appearance,16,Default A,26,19,0,0.002448515130191377,0.1412579788959649,1.0
+ne_cond_matched,video,partner's appearance,17,Default B,26,19,0,0.004783025795284251,0.27370325847318655,1.0
+pool_shift_human,text_without_tags,text,1,Visual central,25,25,1,0.0074007002477831365,0.6754957514279072,0.037375093618207754
+pool_shift_human,text_without_tags,text,2,Visual peripheral,25,25,1,0.007033258803260906,0.5374256475155285,0.1674521631227093
+pool_shift_human,text_without_tags,text,3,Somatomotor A,25,25,1,0.006869364377608944,0.3523111055587993,0.8974383882163754
+pool_shift_human,text_without_tags,text,4,Somatomotor B,25,25,1,0.01060523232480759,0.9080357889521032,0.0021394574095858813
+pool_shift_human,text_without_tags,text,5,Dorsal attention A,25,25,1,0.004118758508645341,0.3635791281384301,0.8974383882163754
+pool_shift_human,text_without_tags,text,6,Dorsal attention B,25,25,1,0.005992131264097113,0.3570230271650532,0.8974383882163754
+pool_shift_human,text_without_tags,text,7,Salience/VenAttn A,25,25,1,0.006056540558369093,0.4646511897656896,0.34753491541339204
+pool_shift_human,text_without_tags,text,8,Salience/VenAttn B,25,25,1,0.005176013616586711,0.3436305669432459,0.8974383882163754
+pool_shift_human,text_without_tags,text,9,Limbic A,25,25,1,0.0023216563196116575,0.29695596091728527,0.8974383882163754
+pool_shift_human,text_without_tags,text,10,Limbic B,25,25,1,0.0030938747433938455,0.31973668579108105,0.8974383882163754
+pool_shift_human,text_without_tags,text,11,Control C,25,25,1,0.004493602679785413,0.2911973803064696,0.8974383882163754
+pool_shift_human,text_without_tags,text,12,Control A,25,25,1,0.003446440724385694,0.23697608977532444,0.8974383882163754
+pool_shift_human,text_without_tags,text,13,Control B,25,25,1,0.004035489745556592,0.2608082687122433,0.8974383882163754
+pool_shift_human,text_without_tags,text,14,Temporal parietal,25,25,1,0.012054783477226222,0.9862117213696105,0.0008416515164602464
+pool_shift_human,text_without_tags,text,15,Default C,25,25,1,0.00405955189712946,0.3394914799502647,0.8974383882163754
+pool_shift_human,text_without_tags,text,16,Default A,25,25,1,0.00461736149901924,0.33405490532835713,0.8974383882163754
+pool_shift_human,text_without_tags,text,17,Default B,25,25,1,0.004784257288172691,0.5608003590332211,0.13772216129714457
+pool_shift_human,audio_operator,partner's voice,1,Visual central,25,25,1,0.007411581758145705,0.8339293753420233,0.0058296499230739915
+pool_shift_human,audio_operator,partner's voice,2,Visual peripheral,25,25,1,0.0027013830942253358,0.3066746225418407,1.0
+pool_shift_human,audio_operator,partner's voice,3,Somatomotor A,25,25,1,0.0025181668046588956,0.14736912345618924,1.0
+pool_shift_human,audio_operator,partner's voice,4,Somatomotor B,25,25,1,0.002595636137911292,0.22444881107866718,1.0
+pool_shift_human,audio_operator,partner's voice,5,Dorsal attention A,25,25,1,0.004998658969265192,0.4829299855159978,0.3343449901234516
+pool_shift_human,audio_operator,partner's voice,6,Dorsal attention B,25,25,1,0.003686409090791739,0.2561654424362444,1.0
+pool_shift_human,audio_operator,partner's voice,7,Salience/VenAttn A,25,25,1,0.002396217409814758,0.1784106755222801,1.0
+pool_shift_human,audio_operator,partner's voice,8,Salience/VenAttn B,25,25,1,0.002509326874198723,0.21778895332597994,1.0
+pool_shift_human,audio_operator,partner's voice,9,Limbic A,25,25,1,0.00385435093566602,0.35949634967955785,0.933394933692588
+pool_shift_human,audio_operator,partner's voice,10,Limbic B,25,25,1,0.003709980753485519,0.3796313889056855,0.8371921009477891
+pool_shift_human,audio_operator,partner's voice,11,Control C,25,25,1,0.0039938737629304,0.3334597223452469,1.0
+pool_shift_human,audio_operator,partner's voice,12,Control A,25,25,1,0.005073742871868876,0.4678719408067853,0.3636093732305646
+pool_shift_human,audio_operator,partner's voice,13,Control B,25,25,1,0.0026741328948432174,0.22495001886549135,1.0
+pool_shift_human,audio_operator,partner's voice,14,Temporal parietal,25,25,1,0.0070242240165119575,0.5642259022687883,0.151248857898205
+pool_shift_human,audio_operator,partner's voice,15,Default C,25,25,1,0.004193840718961624,0.4886422855050678,0.3343449901234516
+pool_shift_human,audio_operator,partner's voice,16,Default A,25,25,1,0.0034214165772348103,0.3172112702279824,1.0
+pool_shift_human,audio_operator,partner's voice,17,Default B,25,25,1,0.003665053716755337,0.31998535397137384,1.0
+pool_shift_human,audio_participant,own voice,1,Visual central,25,25,1,0.007157180750485956,0.566035147697305,0.12958250737445234
+pool_shift_human,audio_participant,own voice,2,Visual peripheral,25,25,1,0.0025731137702482026,0.16502089780263415,0.4174383845088781
+pool_shift_human,audio_participant,own voice,3,Somatomotor A,25,25,1,0.007699508752006494,0.4533912820955928,0.23640119605638443
+pool_shift_human,audio_participant,own voice,4,Somatomotor B,25,25,1,0.004372637090200566,0.3912248813124207,0.23640119605638443
+pool_shift_human,audio_participant,own voice,5,Dorsal attention A,25,25,1,0.008269803395678834,0.6418115576806689,0.060117646712574295
+pool_shift_human,audio_participant,own voice,6,Dorsal attention B,25,25,1,0.008288704391750506,0.5295594990711898,0.18317984774313065
+pool_shift_human,audio_participant,own voice,7,Salience/VenAttn A,25,25,1,0.005939937650391274,0.514355356737317,0.18410440298347883
+pool_shift_human,audio_participant,own voice,8,Salience/VenAttn B,25,25,1,0.005745078390403865,0.5012682509621134,0.19378547554292425
+pool_shift_human,audio_participant,own voice,9,Limbic A,25,25,1,0.004763756047376657,0.45322744941270504,0.23640119605638443
+pool_shift_human,audio_participant,own voice,10,Limbic B,25,25,1,0.004501158078893197,0.4462486724319399,0.23640119605638443
+pool_shift_human,audio_participant,own voice,11,Control C,25,25,1,0.008372601314019427,0.6263085668082318,0.0679613827185122
+pool_shift_human,audio_participant,own voice,12,Control A,25,25,1,0.007502767350092283,0.5294111686103985,0.18317984774313065
+pool_shift_human,audio_participant,own voice,13,Control B,25,25,1,0.00590206519946671,0.4358293152798497,0.23640119605638443
+pool_shift_human,audio_participant,own voice,14,Temporal parietal,25,25,1,0.008961164670803167,0.9205446641276752,0.001938752495440896
+pool_shift_human,audio_participant,own voice,15,Default C,25,25,1,0.0061962147876065445,0.46278525540083487,0.23640119605638443
+pool_shift_human,audio_participant,own voice,16,Default A,25,25,1,0.006115811438816177,0.4076850906011183,0.23640119605638443
+pool_shift_human,audio_participant,own voice,17,Default B,25,25,1,0.005847624857953395,0.4953109924576849,0.19378547554292425
+pool_shift_human,video,partner's appearance,1,Visual central,25,25,1,0.004982220316681366,0.35386679655139186,1.0
+pool_shift_human,video,partner's appearance,2,Visual peripheral,25,25,1,0.003673147767056977,0.26856012963201586,1.0
+pool_shift_human,video,partner's appearance,3,Somatomotor A,25,25,1,0.0028129811029569273,0.19811107098847353,1.0
+pool_shift_human,video,partner's appearance,4,Somatomotor B,25,25,1,0.005843607987782901,0.5599513342549136,0.16889150478893794
+pool_shift_human,video,partner's appearance,5,Dorsal attention A,25,25,1,0.006139283172569808,0.4792235683621738,0.3707853316128441
+pool_shift_human,video,partner's appearance,6,Dorsal attention B,25,25,1,0.005545449316798775,0.38653190193994275,0.9122759176177022
+pool_shift_human,video,partner's appearance,7,Salience/VenAttn A,25,25,1,0.004780071702497435,0.365723212719962,1.0
+pool_shift_human,video,partner's appearance,8,Salience/VenAttn B,25,25,1,0.0013910460949507113,0.10323379712658153,1.0
+pool_shift_human,video,partner's appearance,9,Limbic A,25,25,1,0.0022232980537997766,0.29291686679421075,1.0
+pool_shift_human,video,partner's appearance,10,Limbic B,25,25,1,0.0014839093755655,0.1246295993168113,1.0
+pool_shift_human,video,partner's appearance,11,Control C,25,25,1,0.0035237663237602094,0.2122101046681528,1.0
+pool_shift_human,video,partner's appearance,12,Control A,25,25,1,0.00494977381109215,0.3691534349836011,1.0
+pool_shift_human,video,partner's appearance,13,Control B,25,25,1,0.0024608970622913796,0.19407714727509404,1.0
+pool_shift_human,video,partner's appearance,14,Temporal parietal,25,25,1,0.006910128495792025,0.524904644386486,0.23769691573806548
+pool_shift_human,video,partner's appearance,15,Default C,25,25,1,0.004321477918090463,0.3695280453313903,1.0
+pool_shift_human,video,partner's appearance,16,Default A,25,25,1,0.0021465093931611777,0.1537132999387532,1.0
+pool_shift_human,video,partner's appearance,17,Default B,25,25,1,0.001757761096857952,0.182940479029072,1.0
+pool_shift_robot,text_without_tags,text,1,Visual central,25,25,1,0.00027423145630237457,0.013322810755787498,1.0
+pool_shift_robot,text_without_tags,text,2,Visual peripheral,25,25,1,-0.003810013950680212,-0.28033526848957185,1.0
+pool_shift_robot,text_without_tags,text,3,Somatomotor A,25,25,1,0.005260278282291214,0.28499783562418457,1.0
+pool_shift_robot,text_without_tags,text,4,Somatomotor B,25,25,1,-0.0021824647989124447,-0.14562152854349392,1.0
+pool_shift_robot,text_without_tags,text,5,Dorsal attention A,25,25,1,2.103368604299008e-05,0.0013483658062227563,1.0
+pool_shift_robot,text_without_tags,text,6,Dorsal attention B,25,25,1,0.001654128122647906,0.08744166745767791,1.0
+pool_shift_robot,text_without_tags,text,7,Salience/VenAttn A,25,25,1,0.004430806864585409,0.25048909616119663,1.0
+pool_shift_robot,text_without_tags,text,8,Salience/VenAttn B,25,25,1,0.00394579818914981,0.23095430532161976,1.0
+pool_shift_robot,text_without_tags,text,9,Limbic A,25,25,1,0.00315086219800797,0.41696795648143725,0.8142213998259733
+pool_shift_robot,text_without_tags,text,10,Limbic B,25,25,1,0.0018144827672480432,0.1461989332897905,1.0
+pool_shift_robot,text_without_tags,text,11,Control C,25,25,1,0.002059663656914418,0.126270025111061,1.0
+pool_shift_robot,text_without_tags,text,12,Control A,25,25,1,0.003146250415607758,0.206427187123754,1.0
+pool_shift_robot,text_without_tags,text,13,Control B,25,25,1,0.002267945718496661,0.14439754602613347,1.0
+pool_shift_robot,text_without_tags,text,14,Temporal parietal,25,25,1,0.002669313467216292,0.14037636008142695,1.0
+pool_shift_robot,text_without_tags,text,15,Default C,25,25,1,-0.0020575412389823287,-0.1545987856453089,1.0
+pool_shift_robot,text_without_tags,text,16,Default A,25,25,1,0.0022497022178862886,0.1436451253262022,1.0
+pool_shift_robot,text_without_tags,text,17,Default B,25,25,1,0.0018951763287065149,0.15911576667165117,1.0
+pool_shift_robot,audio_operator,partner's voice,1,Visual central,25,25,1,0.013706572366313318,1.274246945288559,1.7908371499614083e-05
+pool_shift_robot,audio_operator,partner's voice,2,Visual peripheral,25,25,1,0.011859627952162081,0.8519846035393664,0.0005453961302488911
+pool_shift_robot,audio_operator,partner's voice,3,Somatomotor A,25,25,1,0.021216048342531123,1.1072191613018902,8.472340129307832e-05
+pool_shift_robot,audio_operator,partner's voice,4,Somatomotor B,25,25,1,0.016192961921413132,1.2419085242743138,2.2796881067162337e-05
+pool_shift_robot,audio_operator,partner's voice,5,Dorsal attention A,25,25,1,0.015065350728691213,1.3849219601652751,5.148615468813617e-06
+pool_shift_robot,audio_operator,partner's voice,6,Dorsal attention B,25,25,1,0.01617787843228498,1.10856632691934,8.472340129307832e-05
+pool_shift_robot,audio_operator,partner's voice,7,Salience/VenAttn A,25,25,1,0.013651102849694445,1.2215557421274459,2.6155907996976147e-05
+pool_shift_robot,audio_operator,partner's voice,8,Salience/VenAttn B,25,25,1,0.012114273026598989,1.1720573330152506,4.327894661082409e-05
+pool_shift_robot,audio_operator,partner's voice,9,Limbic A,25,25,1,0.012398046825782005,1.8617159130697019,3.127080091327727e-08
+pool_shift_robot,audio_operator,partner's voice,10,Limbic B,25,25,1,0.0146846568252534,1.902309893603767,2.201793712881769e-08
+pool_shift_robot,audio_operator,partner's voice,11,Control C,25,25,1,0.011865564334309192,1.0511592655727728,0.00013064366801404661
+pool_shift_robot,audio_operator,partner's voice,12,Control A,25,25,1,0.012760795308014333,0.9469860359402029,0.00024443098868464627
+pool_shift_robot,audio_operator,partner's voice,13,Control B,25,25,1,0.014278816111987622,1.2477566728055944,2.2796881067162337e-05
+pool_shift_robot,audio_operator,partner's voice,14,Temporal parietal,25,25,1,0.010506978742878032,0.6893405331047441,0.002101543729300728
+pool_shift_robot,audio_operator,partner's voice,15,Default C,25,25,1,0.010669318821749223,1.0015295900252528,0.00016308284587555433
+pool_shift_robot,audio_operator,partner's voice,16,Default A,25,25,1,0.011973357875735214,1.0195180400085981,0.00016233849805538094
+pool_shift_robot,audio_operator,partner's voice,17,Default B,25,25,1,0.01400897708569501,1.391389814423401,5.112542550102864e-06
+pool_shift_robot,audio_participant,own voice,1,Visual central,25,25,1,0.01724797274794737,0.9156907371723806,0.0006818027727529385
+pool_shift_robot,audio_participant,own voice,2,Visual peripheral,25,25,1,0.015780117351981492,0.8765272431594491,0.0006818027727529385
+pool_shift_robot,audio_participant,own voice,3,Somatomotor A,25,25,1,0.025967986443693233,1.1013101733866946,0.00012853532466584107
+pool_shift_robot,audio_participant,own voice,4,Somatomotor B,25,25,1,0.018347995974324682,0.9826121239806156,0.0004051715429594802
+pool_shift_robot,audio_participant,own voice,5,Dorsal attention A,25,25,1,0.018510248372844974,0.9996764432546673,0.0003756540460846853
+pool_shift_robot,audio_participant,own voice,6,Dorsal attention B,25,25,1,0.021197367448551677,1.1076588199785458,0.00012853532466584107
+pool_shift_robot,audio_participant,own voice,7,Salience/VenAttn A,25,25,1,0.017606243260741384,0.9208281111223175,0.0006818027727529385
+pool_shift_robot,audio_participant,own voice,8,Salience/VenAttn B,25,25,1,0.016407092087712908,0.9113039684928526,0.0006818027727529385
+pool_shift_robot,audio_participant,own voice,9,Limbic A,25,25,1,0.018919684347723245,1.4090061516484922,4.4363805405616495e-06
+pool_shift_robot,audio_participant,own voice,10,Limbic B,25,25,1,0.019109404486110808,1.6957761665587676,1.8882918842789203e-07
+pool_shift_robot,audio_participant,own voice,11,Control C,25,25,1,0.014991187379026653,0.8762291891498107,0.0006818027727529385
+pool_shift_robot,audio_participant,own voice,12,Control A,25,25,1,0.015778159477876006,0.9844210017320383,0.0004051715429594802
+pool_shift_robot,audio_participant,own voice,13,Control B,25,25,1,0.01859869429493617,1.1786217533557013,5.764387302032838e-05
+pool_shift_robot,audio_participant,own voice,14,Temporal parietal,25,25,1,0.020715976908416554,1.2550002257793609,2.6093600496375297e-05
+pool_shift_robot,audio_participant,own voice,15,Default C,25,25,1,0.01654008638355434,0.8491049611562116,0.0006818027727529385
+pool_shift_robot,audio_participant,own voice,16,Default A,25,25,1,0.017523277489600964,1.08513072149874,0.00014203392469169408
+pool_shift_robot,audio_participant,own voice,17,Default B,25,25,1,0.017400439071691944,1.2385507987003699,2.9752669696120837e-05
+pool_shift_robot,video,partner's appearance,1,Visual central,25,25,1,0.0039462750610306276,0.26054037987109235,1.0
+pool_shift_robot,video,partner's appearance,2,Visual peripheral,25,25,1,0.0029513335243786733,0.2279856462986633,1.0
+pool_shift_robot,video,partner's appearance,3,Somatomotor A,25,25,1,0.008382072569602527,0.575370291876852,0.0995890014416024
+pool_shift_robot,video,partner's appearance,4,Somatomotor B,25,25,1,0.010885011388673694,1.0492231259295002,0.0003793022604033194
+pool_shift_robot,video,partner's appearance,5,Dorsal attention A,25,25,1,0.005744308973409995,0.43894970205418593,0.4190578129709238
+pool_shift_robot,video,partner's appearance,6,Dorsal attention B,25,25,1,0.004923962542040796,0.3556526138105762,0.7042701893405781
+pool_shift_robot,video,partner's appearance,7,Salience/VenAttn A,25,25,1,0.004897418188281798,0.4055140566709444,0.5384711705575402
+pool_shift_robot,video,partner's appearance,8,Salience/VenAttn B,25,25,1,0.0026870265596530742,0.2074592836897622,1.0
+pool_shift_robot,video,partner's appearance,9,Limbic A,25,25,1,0.007009775422714058,0.9555190999302705,0.0011696407529963745
+pool_shift_robot,video,partner's appearance,10,Limbic B,25,25,1,0.00706458511028279,0.6439764038680261,0.047580730904754204
+pool_shift_robot,video,partner's appearance,11,Control C,25,25,1,0.0003549890249252155,0.02418096413584009,1.0
+pool_shift_robot,video,partner's appearance,12,Control A,25,25,1,0.003767095209000242,0.2815192722008084,1.0
+pool_shift_robot,video,partner's appearance,13,Control B,25,25,1,0.004734738432818939,0.36889246313801427,0.6974498194205622
+pool_shift_robot,video,partner's appearance,14,Temporal parietal,25,25,1,0.008777650468597664,0.7120619545035767,0.0222126327073024
+pool_shift_robot,video,partner's appearance,15,Default C,25,25,1,0.0018516904783626887,0.18961630526918857,1.0
+pool_shift_robot,video,partner's appearance,16,Default A,25,25,1,0.0006422791098986702,0.04717863189613984,1.0
+pool_shift_robot,video,partner's appearance,17,Default B,25,25,1,0.007219629179869572,0.8140605308488449,0.006616192597225561

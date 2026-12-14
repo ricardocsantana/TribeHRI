@@ -1,0 +1,6 @@
+family,condition,fold,train_dataset,config,output_dir,run_name
+transfer,s3_progressive_marseille_robot,0,marseille_robot,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,
+transfer,s3_progressive_marseille_robot,1,marseille_robot,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,
+transfer,s3_progressive_marseille_robot,2,marseille_robot,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,
+transfer,s3_progressive_marseille_robot,3,marseille_robot,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,
+transfer,s3_progressive_marseille_robot,4,marseille_robot,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,

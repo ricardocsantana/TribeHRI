@@ -1,0 +1,17 @@
+*.ckpt
+*.npz
+*.npy
+*.parquet
+outputs/tribe_finetune/
+outputs/transfer/
+outputs/transfer_seeds/
+outputs/transfer_seeds_rerun/
+outputs/seed_train_first_pass/
+outputs/tables/
+outputs/interpretability/
+outputs/interpretability_seeds/
+outputs/deficit_maps/
+outputs/exp4_maps/
+logs/
+__pycache__/
+*.pyc

@@ -1,0 +1,1571 @@
+{
+  "condition_all": {
+    "contrast": "cond_pooled",
+    "eval_state": "all",
+    "label": "Condition effect (pooled model), all timepoints",
+    "vmin": -0.0462,
+    "vmax": 0.1852,
+    "scale_group": "condition",
+    "diverging": true,
+    "own_max": 0.1852,
+    "outlined": true,
+    "n_subjects": "25",
+    "paired": true,
+    "n_sig": 1,
+    "ranking": [
+      {
+        "network": "Visual peripheral",
+        "rel": 0.1852,
+        "q": 0.0079049604751976,
+        "base_r": 0.31
+      },
+      {
+        "network": "Visual central",
+        "rel": 0.1157,
+        "q": 0.0676796616016919,
+        "base_r": 0.278
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "rel": 0.1122,
+        "q": 0.2858235708821455,
+        "base_r": 0.274
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "rel": 0.104,
+        "q": 0.7066114669426653,
+        "base_r": 0.267
+      },
+      {
+        "network": "Limbic A",
+        "rel": 0.0981,
+        "q": 0.5532772336138319,
+        "base_r": 0.18
+      },
+      {
+        "network": "Limbic B",
+        "rel": 0.0859,
+        "q": 1.0,
+        "base_r": 0.172
+      },
+      {
+        "network": "Somatomotor A",
+        "rel": 0.0845,
+        "q": 1.0,
+        "base_r": 0.269
+      },
+      {
+        "network": "Default A",
+        "rel": 0.072,
+        "q": 1.0,
+        "base_r": 0.255
+      },
+      {
+        "network": "Control C",
+        "rel": 0.0698,
+        "q": 1.0,
+        "base_r": 0.293
+      },
+      {
+        "network": "Dorsal attention A",
+        "rel": 0.0662,
+        "q": 1.0,
+        "base_r": 0.25
+      },
+      {
+        "network": "Default C",
+        "rel": 0.0644,
+        "q": 1.0,
+        "base_r": 0.237
+      },
+      {
+        "network": "Default B",
+        "rel": 0.0465,
+        "q": 1.0,
+        "base_r": 0.249
+      },
+      {
+        "network": "Dorsal attention B",
+        "rel": 0.0403,
+        "q": 1.0,
+        "base_r": 0.24
+      },
+      {
+        "network": "Temporal parietal",
+        "rel": 0.0323,
+        "q": 1.0,
+        "base_r": 0.326
+      },
+      {
+        "network": "Control B",
+        "rel": 0.0319,
+        "q": 1.0,
+        "base_r": 0.253
+      },
+      {
+        "network": "Somatomotor B",
+        "rel": 0.0194,
+        "q": 1.0,
+        "base_r": 0.355
+      },
+      {
+        "network": "Control A",
+        "rel": -0.0184,
+        "q": 1.0,
+        "base_r": 0.257
+      }
+    ]
+  },
+  "condition_comprehension": {
+    "contrast": "cond_pooled",
+    "eval_state": "comprehension",
+    "label": "Condition effect, comprehension",
+    "vmin": 0.0,
+    "vmax": 0.2354,
+    "scale_group": null,
+    "diverging": false,
+    "own_max": 0.2354,
+    "outlined": true,
+    "n_subjects": "25",
+    "paired": true,
+    "n_sig": 1,
+    "ranking": [
+      {
+        "network": "Visual peripheral",
+        "rel": 0.2354,
+        "q": 0.0107099464502677,
+        "base_r": 0.272
+      },
+      {
+        "network": "Visual central",
+        "rel": 0.1799,
+        "q": 0.1024794876025619,
+        "base_r": 0.243
+      },
+      {
+        "network": "Dorsal attention A",
+        "rel": 0.148,
+        "q": 0.3257783711081444,
+        "base_r": 0.212
+      },
+      {
+        "network": "Temporal parietal",
+        "rel": 0.1388,
+        "q": 0.2042239788801056,
+        "base_r": 0.258
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "rel": 0.1353,
+        "q": 0.4152829235853821,
+        "base_r": 0.236
+      },
+      {
+        "network": "Control C",
+        "rel": 0.1346,
+        "q": 1.0,
+        "base_r": 0.241
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "rel": 0.1296,
+        "q": 0.4729176354118229,
+        "base_r": 0.238
+      },
+      {
+        "network": "Limbic A",
+        "rel": 0.1038,
+        "q": 1.0,
+        "base_r": 0.168
+      },
+      {
+        "network": "Default A",
+        "rel": 0.098,
+        "q": 1.0,
+        "base_r": 0.223
+      },
+      {
+        "network": "Default C",
+        "rel": 0.0966,
+        "q": 1.0,
+        "base_r": 0.203
+      },
+      {
+        "network": "Dorsal attention B",
+        "rel": 0.0949,
+        "q": 1.0,
+        "base_r": 0.205
+      },
+      {
+        "network": "Limbic B",
+        "rel": 0.0832,
+        "q": 1.0,
+        "base_r": 0.152
+      },
+      {
+        "network": "Somatomotor A",
+        "rel": 0.0825,
+        "q": 1.0,
+        "base_r": 0.239
+      },
+      {
+        "network": "Control B",
+        "rel": 0.0799,
+        "q": 1.0,
+        "base_r": 0.22
+      },
+      {
+        "network": "Default B",
+        "rel": 0.072,
+        "q": 1.0,
+        "base_r": 0.224
+      },
+      {
+        "network": "Somatomotor B",
+        "rel": 0.0627,
+        "q": 1.0,
+        "base_r": 0.297
+      },
+      {
+        "network": "Control A",
+        "rel": 0.0566,
+        "q": 1.0,
+        "base_r": 0.216
+      }
+    ]
+  },
+  "condition_production": {
+    "contrast": "cond_pooled",
+    "eval_state": "production",
+    "label": "Condition effect, production",
+    "vmin": -0.0184,
+    "vmax": 0.1479,
+    "scale_group": null,
+    "diverging": true,
+    "own_max": 0.1479,
+    "outlined": true,
+    "n_subjects": "25",
+    "paired": true,
+    "n_sig": 0,
+    "ranking": [
+      {
+        "network": "Visual peripheral",
+        "rel": 0.1479,
+        "q": 1.0,
+        "base_r": 0.272
+      },
+      {
+        "network": "Visual central",
+        "rel": 0.1141,
+        "q": 1.0,
+        "base_r": 0.255
+      },
+      {
+        "network": "Limbic B",
+        "rel": 0.1085,
+        "q": 1.0,
+        "base_r": 0.156
+      },
+      {
+        "network": "Dorsal attention A",
+        "rel": 0.108,
+        "q": 0.855520722396388,
+        "base_r": 0.229
+      },
+      {
+        "network": "Limbic A",
+        "rel": 0.097,
+        "q": 1.0,
+        "base_r": 0.163
+      },
+      {
+        "network": "Somatomotor A",
+        "rel": 0.0961,
+        "q": 1.0,
+        "base_r": 0.247
+      },
+      {
+        "network": "Dorsal attention B",
+        "rel": 0.0898,
+        "q": 1.0,
+        "base_r": 0.223
+      },
+      {
+        "network": "Control C",
+        "rel": 0.0841,
+        "q": 1.0,
+        "base_r": 0.274
+      },
+      {
+        "network": "Default C",
+        "rel": 0.0736,
+        "q": 1.0,
+        "base_r": 0.208
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "rel": 0.0664,
+        "q": 1.0,
+        "base_r": 0.244
+      },
+      {
+        "network": "Temporal parietal",
+        "rel": 0.0641,
+        "q": 0.855520722396388,
+        "base_r": 0.29
+      },
+      {
+        "network": "Default A",
+        "rel": 0.0524,
+        "q": 1.0,
+        "base_r": 0.237
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "rel": 0.0436,
+        "q": 1.0,
+        "base_r": 0.239
+      },
+      {
+        "network": "Default B",
+        "rel": 0.032,
+        "q": 1.0,
+        "base_r": 0.227
+      },
+      {
+        "network": "Control B",
+        "rel": 0.0279,
+        "q": 1.0,
+        "base_r": 0.233
+      },
+      {
+        "network": "Control A",
+        "rel": 0.0118,
+        "q": 1.0,
+        "base_r": 0.232
+      },
+      {
+        "network": "Somatomotor B",
+        "rel": -0.0184,
+        "q": 1.0,
+        "base_r": 0.302
+      }
+    ]
+  },
+  "deficit_all": {
+    "contrast": "deficit_human",
+    "eval_state": "all",
+    "label": "Cost of robot-training when predicting human",
+    "vmin": 0.0,
+    "vmax": 0.7739,
+    "scale_group": "deficit",
+    "diverging": false,
+    "own_max": 0.7739,
+    "outlined": false,
+    "n_subjects": "25",
+    "paired": true,
+    "n_sig": 17,
+    "ranking": [
+      {
+        "network": "Limbic A",
+        "rel": 0.7739,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.094
+      },
+      {
+        "network": "Limbic B",
+        "rel": 0.7536,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.089
+      },
+      {
+        "network": "Default B",
+        "rel": 0.5197,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.15
+      },
+      {
+        "network": "Visual central",
+        "rel": 0.5162,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.182
+      },
+      {
+        "network": "Dorsal attention B",
+        "rel": 0.4902,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.143
+      },
+      {
+        "network": "Dorsal attention A",
+        "rel": 0.4603,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.159
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "rel": 0.4365,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.192
+      },
+      {
+        "network": "Somatomotor A",
+        "rel": 0.4348,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.175
+      },
+      {
+        "network": "Control B",
+        "rel": 0.3877,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.164
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "rel": 0.387,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.192
+      },
+      {
+        "network": "Somatomotor B",
+        "rel": 0.3644,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.244
+      },
+      {
+        "network": "Temporal parietal",
+        "rel": 0.3483,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.222
+      },
+      {
+        "network": "Visual peripheral",
+        "rel": 0.3451,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.255
+      },
+      {
+        "network": "Default A",
+        "rel": 0.342,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.178
+      },
+      {
+        "network": "Default C",
+        "rel": 0.34,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.163
+      },
+      {
+        "network": "Control A",
+        "rel": 0.3114,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.166
+      },
+      {
+        "network": "Control C",
+        "rel": 0.2689,
+        "q": 8.499957500212499e-05,
+        "base_r": 0.22
+      }
+    ]
+  },
+  "deficit_robot_all": {
+    "contrast": "deficit_robot",
+    "eval_state": "all",
+    "label": "Cost of human-training when predicting robot",
+    "vmin": 0.0,
+    "vmax": 0.7739,
+    "scale_group": "deficit",
+    "diverging": false,
+    "own_max": 0.1423,
+    "outlined": false,
+    "n_subjects": "25",
+    "paired": true,
+    "n_sig": 5,
+    "ranking": [
+      {
+        "network": "Control A",
+        "rel": 0.1423,
+        "q": 0.0388048059759701,
+        "base_r": 0.186
+      },
+      {
+        "network": "Temporal parietal",
+        "rel": 0.1208,
+        "q": 0.0299598502007489,
+        "base_r": 0.24
+      },
+      {
+        "network": "Control B",
+        "rel": 0.1206,
+        "q": 0.0872995635021824,
+        "base_r": 0.183
+      },
+      {
+        "network": "Somatomotor B",
+        "rel": 0.1146,
+        "q": 0.0016999915000425,
+        "base_r": 0.273
+      },
+      {
+        "network": "Dorsal attention B",
+        "rel": 0.1129,
+        "q": 0.1356893215533922,
+        "base_r": 0.17
+      },
+      {
+        "network": "Visual peripheral",
+        "rel": 0.1101,
+        "q": 0.0032799836000819,
+        "base_r": 0.239
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "rel": 0.1033,
+        "q": 0.0991495042524787,
+        "base_r": 0.203
+      },
+      {
+        "network": "Visual central",
+        "rel": 0.1028,
+        "q": 0.0991495042524787,
+        "base_r": 0.2
+      },
+      {
+        "network": "Dorsal attention A",
+        "rel": 0.1018,
+        "q": 0.0872995635021824,
+        "base_r": 0.18
+      },
+      {
+        "network": "Default B",
+        "rel": 0.0976,
+        "q": 0.0151499242503787,
+        "base_r": 0.181
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "rel": 0.0953,
+        "q": 0.1356893215533922,
+        "base_r": 0.199
+      },
+      {
+        "network": "Default C",
+        "rel": 0.0873,
+        "q": 0.0991495042524787,
+        "base_r": 0.18
+      },
+      {
+        "network": "Control C",
+        "rel": 0.0855,
+        "q": 0.1356893215533922,
+        "base_r": 0.233
+      },
+      {
+        "network": "Default A",
+        "rel": 0.0849,
+        "q": 0.1026544867275663,
+        "base_r": 0.196
+      },
+      {
+        "network": "Somatomotor A",
+        "rel": 0.0694,
+        "q": 0.4898225508872456,
+        "base_r": 0.193
+      },
+      {
+        "network": "Limbic A",
+        "rel": 0.0606,
+        "q": 0.4898225508872456,
+        "base_r": 0.119
+      },
+      {
+        "network": "Limbic B",
+        "rel": 0.034,
+        "q": 0.4904025479872601,
+        "base_r": 0.119
+      }
+    ]
+  },
+  "ne_condition_all": {
+    "contrast": "ne_cond_pooled",
+    "eval_state": "all",
+    "label": "NeuroEngage condition effect, pooled model",
+    "vmin": -0.0462,
+    "vmax": 0.1852,
+    "scale_group": "condition",
+    "diverging": true,
+    "own_max": 0.102,
+    "outlined": true,
+    "n_subjects": "26v19",
+    "paired": false,
+    "n_sig": 0,
+    "ranking": [
+      {
+        "network": "Visual peripheral",
+        "rel": 0.102,
+        "q": 1.0,
+        "base_r": 0.221
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "rel": 0.0912,
+        "q": 1.0,
+        "base_r": 0.172
+      },
+      {
+        "network": "Somatomotor A",
+        "rel": 0.089,
+        "q": 1.0,
+        "base_r": 0.17
+      },
+      {
+        "network": "Visual central",
+        "rel": 0.0483,
+        "q": 1.0,
+        "base_r": 0.218
+      },
+      {
+        "network": "Dorsal attention B",
+        "rel": 0.0453,
+        "q": 1.0,
+        "base_r": 0.156
+      },
+      {
+        "network": "Dorsal attention A",
+        "rel": 0.0353,
+        "q": 1.0,
+        "base_r": 0.174
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "rel": 0.0279,
+        "q": 1.0,
+        "base_r": 0.171
+      },
+      {
+        "network": "Limbic B",
+        "rel": 0.0242,
+        "q": 1.0,
+        "base_r": 0.119
+      },
+      {
+        "network": "Somatomotor B",
+        "rel": 0.0128,
+        "q": 1.0,
+        "base_r": 0.224
+      },
+      {
+        "network": "Default C",
+        "rel": 0.0112,
+        "q": 1.0,
+        "base_r": 0.155
+      },
+      {
+        "network": "Limbic A",
+        "rel": -0.0063,
+        "q": 1.0,
+        "base_r": 0.127
+      },
+      {
+        "network": "Default B",
+        "rel": -0.0159,
+        "q": 1.0,
+        "base_r": 0.181
+      },
+      {
+        "network": "Temporal parietal",
+        "rel": -0.0241,
+        "q": 1.0,
+        "base_r": 0.225
+      },
+      {
+        "network": "Default A",
+        "rel": -0.0253,
+        "q": 1.0,
+        "base_r": 0.189
+      },
+      {
+        "network": "Control A",
+        "rel": -0.0312,
+        "q": 1.0,
+        "base_r": 0.168
+      },
+      {
+        "network": "Control C",
+        "rel": -0.034,
+        "q": 1.0,
+        "base_r": 0.203
+      },
+      {
+        "network": "Control B",
+        "rel": -0.0462,
+        "q": 1.0,
+        "base_r": 0.172
+      }
+    ]
+  },
+  "shapley_share_video": {
+    "corpus": "Marseille",
+    "modality": "video",
+    "column": "share_human",
+    "label": "Share of explained accuracy taken by the partner's appearance",
+    "vmin": 0.0,
+    "vmax": 0.2903,
+    "scale_group": null,
+    "diverging": false,
+    "own_range": [
+      0.2177,
+      0.2903
+    ],
+    "spread_ratio": 1.33,
+    "ranking": [
+      {
+        "network": "Visual central",
+        "value": 0.2903
+      },
+      {
+        "network": "Temporal parietal",
+        "value": 0.2798
+      },
+      {
+        "network": "Visual peripheral",
+        "value": 0.271
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": 0.2663
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": 0.2486
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": 0.2461
+      },
+      {
+        "network": "Default C",
+        "value": 0.2439
+      },
+      {
+        "network": "Somatomotor B",
+        "value": 0.2434
+      },
+      {
+        "network": "Control C",
+        "value": 0.2415
+      },
+      {
+        "network": "Somatomotor A",
+        "value": 0.2393
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": 0.2372
+      },
+      {
+        "network": "Control B",
+        "value": 0.2319
+      },
+      {
+        "network": "Default A",
+        "value": 0.2312
+      },
+      {
+        "network": "Default B",
+        "value": 0.2296
+      },
+      {
+        "network": "Limbic B",
+        "value": 0.2256
+      },
+      {
+        "network": "Control A",
+        "value": 0.224
+      },
+      {
+        "network": "Limbic A",
+        "value": 0.2177
+      }
+    ]
+  },
+  "shapley_share_voice": {
+    "corpus": "Marseille",
+    "modality": "audio_operator",
+    "column": "share_human",
+    "label": "Share of explained accuracy taken by the partner's voice",
+    "vmin": 0.0,
+    "vmax": 0.3274,
+    "scale_group": null,
+    "diverging": false,
+    "own_range": [
+      0.2761,
+      0.3274
+    ],
+    "spread_ratio": 1.19,
+    "ranking": [
+      {
+        "network": "Temporal parietal",
+        "value": 0.3274
+      },
+      {
+        "network": "Visual peripheral",
+        "value": 0.3221
+      },
+      {
+        "network": "Somatomotor B",
+        "value": 0.3197
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": 0.3103
+      },
+      {
+        "network": "Visual central",
+        "value": 0.3099
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": 0.3095
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": 0.3082
+      },
+      {
+        "network": "Somatomotor A",
+        "value": 0.3059
+      },
+      {
+        "network": "Limbic B",
+        "value": 0.3038
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": 0.3021
+      },
+      {
+        "network": "Default B",
+        "value": 0.2962
+      },
+      {
+        "network": "Default C",
+        "value": 0.294
+      },
+      {
+        "network": "Control B",
+        "value": 0.2895
+      },
+      {
+        "network": "Control A",
+        "value": 0.2881
+      },
+      {
+        "network": "Limbic A",
+        "value": 0.2872
+      },
+      {
+        "network": "Default A",
+        "value": 0.2778
+      },
+      {
+        "network": "Control C",
+        "value": 0.2761
+      }
+    ]
+  },
+  "shapley_delta_video": {
+    "corpus": "Marseille",
+    "modality": "video",
+    "column": "delta_human_minus_robot",
+    "label": "Video channel: how much more it contributes for the human partner",
+    "vmin": -0.0209,
+    "vmax": 0.031,
+    "scale_group": "delta",
+    "diverging": true,
+    "own_range": [
+      0.0093,
+      0.031
+    ],
+    "spread_ratio": 3.33,
+    "ranking": [
+      {
+        "network": "Visual peripheral",
+        "value": 0.031
+      },
+      {
+        "network": "Visual central",
+        "value": 0.0214
+      },
+      {
+        "network": "Somatomotor A",
+        "value": 0.0209
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": 0.0182
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": 0.0172
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": 0.0169
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": 0.0166
+      },
+      {
+        "network": "Somatomotor B",
+        "value": 0.0146
+      },
+      {
+        "network": "Control B",
+        "value": 0.0136
+      },
+      {
+        "network": "Default C",
+        "value": 0.0135
+      },
+      {
+        "network": "Default A",
+        "value": 0.0128
+      },
+      {
+        "network": "Default B",
+        "value": 0.0127
+      },
+      {
+        "network": "Limbic B",
+        "value": 0.0117
+      },
+      {
+        "network": "Control C",
+        "value": 0.0116
+      },
+      {
+        "network": "Control A",
+        "value": 0.0108
+      },
+      {
+        "network": "Limbic A",
+        "value": 0.0105
+      },
+      {
+        "network": "Temporal parietal",
+        "value": 0.0093
+      }
+    ]
+  },
+  "shapley_delta_voice": {
+    "corpus": "Marseille",
+    "modality": "audio_operator",
+    "column": "delta_human_minus_robot",
+    "label": "Partner's voice: how much more it contributes for the human partner",
+    "vmin": -0.0209,
+    "vmax": 0.031,
+    "scale_group": "delta",
+    "diverging": true,
+    "own_range": [
+      -0.0087,
+      0.0261
+    ],
+    "spread_ratio": 26141695.28,
+    "ranking": [
+      {
+        "network": "Visual peripheral",
+        "value": 0.0261
+      },
+      {
+        "network": "Visual central",
+        "value": 0.0138
+      },
+      {
+        "network": "Somatomotor A",
+        "value": 0.0121
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": 0.0078
+      },
+      {
+        "network": "Limbic A",
+        "value": 0.0077
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": 0.0073
+      },
+      {
+        "network": "Default C",
+        "value": 0.0072
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": 0.0066
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": 0.0061
+      },
+      {
+        "network": "Limbic B",
+        "value": 0.0059
+      },
+      {
+        "network": "Control B",
+        "value": 0.0048
+      },
+      {
+        "network": "Default B",
+        "value": 0.0044
+      },
+      {
+        "network": "Control C",
+        "value": 0.004
+      },
+      {
+        "network": "Default A",
+        "value": 0.0038
+      },
+      {
+        "network": "Control A",
+        "value": 0.0029
+      },
+      {
+        "network": "Somatomotor B",
+        "value": -0.0005
+      },
+      {
+        "network": "Temporal parietal",
+        "value": -0.0087
+      }
+    ]
+  },
+  "shapley_delta_video_ne": {
+    "corpus": "NeuroEngage",
+    "modality": "video",
+    "column": "delta_human_minus_robot",
+    "label": "NeuroEngage, video channel: human minus robot",
+    "vmin": -0.0209,
+    "vmax": 0.031,
+    "scale_group": "delta",
+    "diverging": true,
+    "own_range": [
+      -0.0009,
+      0.0103
+    ],
+    "spread_ratio": 10339395.75,
+    "ranking": [
+      {
+        "network": "Salience/VenAttn A",
+        "value": 0.0103
+      },
+      {
+        "network": "Somatomotor B",
+        "value": 0.0077
+      },
+      {
+        "network": "Visual peripheral",
+        "value": 0.0075
+      },
+      {
+        "network": "Visual central",
+        "value": 0.007
+      },
+      {
+        "network": "Somatomotor A",
+        "value": 0.0061
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": 0.0054
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": 0.0052
+      },
+      {
+        "network": "Limbic A",
+        "value": 0.0044
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": 0.0037
+      },
+      {
+        "network": "Limbic B",
+        "value": 0.0025
+      },
+      {
+        "network": "Default B",
+        "value": 0.0023
+      },
+      {
+        "network": "Temporal parietal",
+        "value": 0.0022
+      },
+      {
+        "network": "Default C",
+        "value": 0.0018
+      },
+      {
+        "network": "Control A",
+        "value": -0.0003
+      },
+      {
+        "network": "Control C",
+        "value": -0.0005
+      },
+      {
+        "network": "Default A",
+        "value": -0.0007
+      },
+      {
+        "network": "Control B",
+        "value": -0.0009
+      }
+    ]
+  },
+  "shapley_delta_voice_ne": {
+    "corpus": "NeuroEngage",
+    "modality": "audio_operator",
+    "column": "delta_human_minus_robot",
+    "label": "NeuroEngage, partner's voice: human minus robot",
+    "vmin": -0.0209,
+    "vmax": 0.031,
+    "scale_group": "delta",
+    "diverging": true,
+    "own_range": [
+      -0.0035,
+      0.009
+    ],
+    "spread_ratio": 8964849.29,
+    "ranking": [
+      {
+        "network": "Somatomotor A",
+        "value": 0.009
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": 0.0078
+      },
+      {
+        "network": "Visual central",
+        "value": 0.0069
+      },
+      {
+        "network": "Visual peripheral",
+        "value": 0.0063
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": 0.0052
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": 0.0051
+      },
+      {
+        "network": "Somatomotor B",
+        "value": 0.0044
+      },
+      {
+        "network": "Limbic B",
+        "value": 0.003
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": 0.0029
+      },
+      {
+        "network": "Limbic A",
+        "value": 0.0012
+      },
+      {
+        "network": "Default C",
+        "value": 0.0008
+      },
+      {
+        "network": "Default A",
+        "value": 0.0006
+      },
+      {
+        "network": "Control B",
+        "value": 0.0006
+      },
+      {
+        "network": "Default B",
+        "value": 0.0003
+      },
+      {
+        "network": "Control A",
+        "value": -0.0001
+      },
+      {
+        "network": "Control C",
+        "value": -0.0028
+      },
+      {
+        "network": "Temporal parietal",
+        "value": -0.0035
+      }
+    ]
+  },
+  "shapley_delta_text": {
+    "corpus": "Marseille",
+    "modality": "text_without_tags",
+    "column": "delta_human_minus_robot",
+    "label": "Transcript: how much more it contributes for the human partner",
+    "vmin": -0.0209,
+    "vmax": 0.031,
+    "scale_group": "delta",
+    "diverging": true,
+    "own_range": [
+      -0.0209,
+      -0.0032
+    ],
+    "spread_ratio": -3231009.82,
+    "ranking": [
+      {
+        "network": "Limbic A",
+        "value": -0.0032
+      },
+      {
+        "network": "Control A",
+        "value": -0.0051
+      },
+      {
+        "network": "Limbic B",
+        "value": -0.006
+      },
+      {
+        "network": "Default C",
+        "value": -0.0066
+      },
+      {
+        "network": "Somatomotor A",
+        "value": -0.007
+      },
+      {
+        "network": "Control C",
+        "value": -0.0074
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": -0.0078
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": -0.0079
+      },
+      {
+        "network": "Visual central",
+        "value": -0.0079
+      },
+      {
+        "network": "Control B",
+        "value": -0.0081
+      },
+      {
+        "network": "Visual peripheral",
+        "value": -0.009
+      },
+      {
+        "network": "Default A",
+        "value": -0.0098
+      },
+      {
+        "network": "Default B",
+        "value": -0.0098
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": -0.01
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": -0.0126
+      },
+      {
+        "network": "Somatomotor B",
+        "value": -0.0196
+      },
+      {
+        "network": "Temporal parietal",
+        "value": -0.0209
+      }
+    ]
+  },
+  "shapley_delta_own": {
+    "corpus": "Marseille",
+    "modality": "audio_participant",
+    "column": "delta_human_minus_robot",
+    "label": "Participant's own voice (control): human minus robot",
+    "vmin": -0.0209,
+    "vmax": 0.031,
+    "scale_group": "delta",
+    "diverging": true,
+    "own_range": [
+      0.0035,
+      0.0198
+    ],
+    "spread_ratio": 5.72,
+    "ranking": [
+      {
+        "network": "Visual peripheral",
+        "value": 0.0198
+      },
+      {
+        "network": "Visual central",
+        "value": 0.0144
+      },
+      {
+        "network": "Somatomotor A",
+        "value": 0.0123
+      },
+      {
+        "network": "Control B",
+        "value": 0.0118
+      },
+      {
+        "network": "Default B",
+        "value": 0.0114
+      },
+      {
+        "network": "Somatomotor B",
+        "value": 0.011
+      },
+      {
+        "network": "Limbic A",
+        "value": 0.0106
+      },
+      {
+        "network": "Default A",
+        "value": 0.0093
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": 0.0089
+      },
+      {
+        "network": "Limbic B",
+        "value": 0.0089
+      },
+      {
+        "network": "Control A",
+        "value": 0.0088
+      },
+      {
+        "network": "Default C",
+        "value": 0.0087
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": 0.0086
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": 0.0085
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": 0.0082
+      },
+      {
+        "network": "Control C",
+        "value": 0.0073
+      },
+      {
+        "network": "Temporal parietal",
+        "value": 0.0035
+      }
+    ]
+  },
+  "shapley_delta_text_ne": {
+    "corpus": "NeuroEngage",
+    "modality": "text_without_tags",
+    "column": "delta_human_minus_robot",
+    "label": "NeuroEngage, transcript: human minus robot",
+    "vmin": -0.0209,
+    "vmax": 0.031,
+    "scale_group": "delta",
+    "diverging": true,
+    "own_range": [
+      -0.0061,
+      0.0099
+    ],
+    "spread_ratio": 9860168.82,
+    "ranking": [
+      {
+        "network": "Visual peripheral",
+        "value": 0.0099
+      },
+      {
+        "network": "Temporal parietal",
+        "value": 0.0022
+      },
+      {
+        "network": "Default C",
+        "value": 0.0008
+      },
+      {
+        "network": "Visual central",
+        "value": -0.0002
+      },
+      {
+        "network": "Limbic A",
+        "value": -0.0022
+      },
+      {
+        "network": "Default B",
+        "value": -0.0025
+      },
+      {
+        "network": "Control C",
+        "value": -0.0028
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": -0.003
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": -0.0031
+      },
+      {
+        "network": "Control B",
+        "value": -0.0032
+      },
+      {
+        "network": "Default A",
+        "value": -0.0032
+      },
+      {
+        "network": "Control A",
+        "value": -0.0032
+      },
+      {
+        "network": "Somatomotor A",
+        "value": -0.0052
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": -0.0055
+      },
+      {
+        "network": "Limbic B",
+        "value": -0.0058
+      },
+      {
+        "network": "Somatomotor B",
+        "value": -0.0059
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": -0.0061
+      }
+    ]
+  },
+  "shapley_delta_own_ne": {
+    "corpus": "NeuroEngage",
+    "modality": "audio_participant",
+    "column": "delta_human_minus_robot",
+    "label": "NeuroEngage, participant's own voice (control): human minus robot",
+    "vmin": -0.0209,
+    "vmax": 0.031,
+    "scale_group": "delta",
+    "diverging": true,
+    "own_range": [
+      -0.0113,
+      0.0036
+    ],
+    "spread_ratio": 3577545.27,
+    "ranking": [
+      {
+        "network": "Somatomotor A",
+        "value": 0.0036
+      },
+      {
+        "network": "Limbic B",
+        "value": 0.0023
+      },
+      {
+        "network": "Salience/VenAttn A",
+        "value": 0.0004
+      },
+      {
+        "network": "Somatomotor B",
+        "value": -0.0022
+      },
+      {
+        "network": "Visual peripheral",
+        "value": -0.0022
+      },
+      {
+        "network": "Visual central",
+        "value": -0.0022
+      },
+      {
+        "network": "Dorsal attention B",
+        "value": -0.0024
+      },
+      {
+        "network": "Limbic A",
+        "value": -0.0034
+      },
+      {
+        "network": "Dorsal attention A",
+        "value": -0.004
+      },
+      {
+        "network": "Default C",
+        "value": -0.004
+      },
+      {
+        "network": "Salience/VenAttn B",
+        "value": -0.0047
+      },
+      {
+        "network": "Default B",
+        "value": -0.0059
+      },
+      {
+        "network": "Default A",
+        "value": -0.0065
+      },
+      {
+        "network": "Control A",
+        "value": -0.0076
+      },
+      {
+        "network": "Control B",
+        "value": -0.0088
+      },
+      {
+        "network": "Control C",
+        "value": -0.0095
+      },
+      {
+        "network": "Temporal parietal",
+        "value": -0.0113
+      }
+    ]
+  },
+  "_render": {
+    "contour_color": "#6B3020",
+    "line_styles_applied": [
+      "auditory"
+    ],
+    "groups": {
+      "auditory": [
+        "Somatomotor B"
+      ]
+    }
+  }
+}

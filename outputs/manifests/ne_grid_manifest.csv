@@ -1,0 +1,11 @@
+family,condition,fold,train_dataset,config,output_dir,run_name
+tribe_finetune,full_train_dual_audio_linear_fusion,0,dialog2brain_loso,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,ne_hh_loso
+tribe_finetune,full_train_dual_audio_linear_fusion,1,dialog2brain_loso,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,ne_hh_loso
+tribe_finetune,full_train_dual_audio_linear_fusion,2,dialog2brain_loso,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,ne_hh_loso
+tribe_finetune,full_train_dual_audio_linear_fusion,3,dialog2brain_loso,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,ne_hh_loso
+tribe_finetune,full_train_dual_audio_linear_fusion,4,dialog2brain_loso,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/tribe_finetune,ne_hh_loso
+transfer,s2rev_zeroshot_dialog2brain,0,,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,
+transfer,s2rev_zeroshot_dialog2brain,1,,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,
+transfer,s2rev_zeroshot_dialog2brain,2,,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,
+transfer,s2rev_zeroshot_dialog2brain,3,,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,
+transfer,s2rev_zeroshot_dialog2brain,4,,/proj/multimodal-conversation/users/x_rcald/TribeHRI/configs/tribehri.yaml,/proj/multimodal-conversation/users/x_rcald/TribeHRI/outputs/transfer,

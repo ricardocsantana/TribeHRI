@@ -1,0 +1,167 @@
+{
+  "margin_fisher_z": 0.02,
+  "bootstrap": 20000,
+  "seed": 2026,
+  "arms": {
+    "mar_h2h": [
+      "s2",
+      "marseille_paired_h2h",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_h2r": [
+      "s2",
+      "marseille_paired_h2r",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_r2h": [
+      "s2",
+      "marseille_paired_r2h",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_r2r": [
+      "s2",
+      "marseille_paired_r2r",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_b2h": [
+      "s2",
+      "marseille_paired_b2h",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_b2r": [
+      "s2",
+      "marseille_paired_b2r",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_m2h": [
+      "s2",
+      "marseille_paired_m2h",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_m2r": [
+      "s2",
+      "marseille_paired_m2r",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "ne_h2h": [
+      "loro",
+      "neuroengage_loro_h2h",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "ne_r2r": [
+      "loro",
+      "neuroengage_loro_r2r",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "ne_b2h": [
+      "loro",
+      "neuroengage_loro_b2h",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "ne_b2r": [
+      "loro",
+      "neuroengage_loro_b2r",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_loso_h2h": [
+      "transfer2",
+      "marseille_human_primary",
+      "mar_hh_loso_avgsubj"
+    ],
+    "mar_loso_r2h": [
+      "transfer2",
+      "marseille_human_primary",
+      "s2mar_rev_zeroshot_mar_hh"
+    ],
+    "mar_loso_h2r": [
+      "transfer2",
+      "marseille_robot",
+      "s1mar_zeroshot_marseille_robot"
+    ],
+    "mar_loso_r2r": [
+      "transfer2",
+      "marseille_robot",
+      "s2_mar_robot_avgsubj"
+    ],
+    "ne_loso_h2h": [
+      "transfer2",
+      "dialog2brain_loso",
+      "ne_hh_loso_avgsubj"
+    ],
+    "ne_loso_r2h": [
+      "transfer2",
+      "dialog2brain_loso",
+      "s2rev_zeroshot_dialog2brain"
+    ],
+    "ne_loso_h2r": [
+      "transfer2",
+      "neuroengage_robot",
+      "ne_hh_loso_zeroshot_ne_robot"
+    ],
+    "ne_loso_r2r": [
+      "transfer2",
+      "neuroengage_robot",
+      "s2_ne_robot_avgsubj"
+    ],
+    "marne_b2marhh": [
+      "balcheck",
+      "mar_ne_pooled_b2marhh",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "marne_b2marhr": [
+      "balcheck",
+      "mar_ne_pooled_b2marhr",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "marne_b2nehh": [
+      "balcheck",
+      "mar_ne_pooled_b2nehh",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "marne_b2nehr": [
+      "balcheck",
+      "mar_ne_pooled_b2nehr",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "marne_bal_b2marhh": [
+      "balcheck",
+      "mar_ne_balanced_b2marhh",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "marne_bal_b2marhr": [
+      "balcheck",
+      "mar_ne_balanced_b2marhr",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "marne_bal_b2nehh": [
+      "balcheck",
+      "mar_ne_balanced_b2nehh",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "marne_bal_b2nehr": [
+      "balcheck",
+      "mar_ne_balanced_b2nehr",
+      "full_train_dual_audio_linear_fusion"
+    ],
+    "mar_s2": [
+      "transfer2",
+      "marseille_robot",
+      "s2_mar_robot_avgsubj"
+    ],
+    "mar_s3": [
+      "transfer2",
+      "marseille_robot",
+      "s3_progressive_marseille_robot"
+    ],
+    "ne_s2": [
+      "transfer2",
+      "neuroengage_robot",
+      "s2_ne_robot_avgsubj"
+    ],
+    "ne_s3": [
+      "transfer2",
+      "neuroengage_robot",
+      "s3_progressive_neuroengage_robot"
+    ]
+  }
+}
